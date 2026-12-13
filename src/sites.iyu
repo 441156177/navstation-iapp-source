@@ -1,0 +1,149 @@
+<View id="1" did="0" type="LinearLayout">
+<ppt>width=-1
+height=-1
+orientation=vertical
+background=#F5F6FA</ppt>
+<event></event>
+</View>
+<View id="2" did="1" type="LinearLayout">
+<ppt>width=-1
+height=60dp
+orientation=horizontal
+gravity=center_vertical
+background=#FFFFFF
+paddingLeft=16dp
+paddingRight=16dp</ppt>
+<event></event>
+</View>
+<View id="3" did="2" type="TextView">
+<ppt>width=0dp
+height=-2
+layout_weight=1
+text=全部站点
+textSize=19sp
+textStyle=bold
+textColor=#202337</ppt>
+<event></event>
+</View>
+<View id="4" did="2" type="TextView">
+<ppt>width=-2
+height=-2
+text=‹ 返回
+textSize=13sp
+textColor=#6366F1
+padding=8dp</ppt>
+<event><eventItme type="clicki">uigo("category.iyu")</eventItme></event>
+</View>
+<View id="5" did="1" type="LinearLayout">
+<ppt>width=-1
+height=54dp
+orientation=horizontal
+gravity=center_vertical
+paddingLeft=16dp
+paddingRight=16dp
+background=#F5F6FA</ppt>
+<event></event>
+</View>
+<View id="6" did="5" type="EditText">
+<ppt>width=0dp
+height=44dp
+layout_weight=1
+hint=搜索站点、标签或简介
+textSize=13sp
+singleLine=true
+background=#FFFFFF
+paddingLeft=12dp</ppt>
+<event></event>
+</View>
+<View id="7" did="5" type="Button">
+<ppt>width=72dp
+height=42dp
+text=搜索
+textSize=13sp
+textColor=#FFFFFF
+background=#4F46E5
+layout_marginLeft=8dp</ppt>
+<event><eventItme type="clicki">gvs(st_vW,6,qv)
+ug(qv,"text",sss.query)
+strim(sss.query,sss.query)
+us(3,"text","搜索结果")
+fn navdata.loadSites(8,"search")</eventItme></event>
+</View>
+<View id="8" did="1" type="ListView">
+<ppt>width=-1
+height=0
+layout_weight=1
+dividerheight=0
+paddingLeft=14dp
+paddingRight=14dp
+paddingTop=8dp
+background=#F5F6FA</ppt>
+<event></event>
+</View>
+<View id="9" did="1" type="LinearLayout">
+<ppt>width=-1
+height=58dp
+orientation=horizontal
+gravity=center_vertical
+background=#FFFFFF</ppt>
+<event></event>
+</View>
+<View id="10" did="9" type="TextView">
+<ppt>width=0dp
+height=-1
+layout_weight=1
+text=⌂ 首页
+gravity=center
+textSize=11sp
+textColor=#8B90A0</ppt>
+<event><eventItme type="clicki">uigo("main.iyu")</eventItme></event>
+</View>
+<View id="11" did="9" type="TextView">
+<ppt>width=0dp
+height=-1
+layout_weight=1
+text=▦ 分类
+gravity=center
+textSize=11sp
+textColor=#4F46E5</ppt>
+<event><eventItme type="clicki">uigo("category.iyu")</eventItme></event>
+</View>
+<View id="12" did="9" type="TextView">
+<ppt>width=0dp
+height=-1
+layout_weight=1
+text=＋ 发布
+gravity=center
+textSize=11sp
+textColor=#8B90A0</ppt>
+<event><eventItme type="clicki">uigo("publish.iyu")</eventItme></event>
+</View>
+<View id="13" did="9" type="TextView">
+<ppt>width=0dp
+height=-1
+layout_weight=1
+text=◉ 动态
+gravity=center
+textSize=11sp
+textColor=#8B90A0</ppt>
+<event><eventItme type="clicki">uigo("feed_live.iyu")</eventItme></event>
+</View>
+<View id="14" did="9" type="TextView">
+<ppt>width=0dp
+height=-1
+layout_weight=1
+text=♙ 我的
+gravity=center
+textSize=11sp
+textColor=#8B90A0</ppt>
+<event><eventItme type="clicki">uigo("mine.iyu")</eventItme></event>
+</View>
+<UIEventset><eventItme type="loading">s mode=sss.siteMode
+f(mode==null||mode==""){s mode="all"}
+fn navdata.loadSites(8,mode)
+sss.siteMode=""
+f(sss.category!=null&amp;&amp;sss.category!=""&amp;&amp;mode=="all")
+{
+  us(3,"text","分类站点")
+  fn navdata.loadSites(8,"category")
+}</eventItme></UIEventset>

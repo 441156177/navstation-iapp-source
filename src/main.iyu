@@ -52,7 +52,7 @@ background=#FFFFFF
 paddingLeft=16dp
 paddingRight=16dp
 layout_marginTop=15dp</ppt>
-<event></event>
+<event><eventItme type="clicki">uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="7" did="3" type="TextView">
 <ppt>width=-1
@@ -97,7 +97,8 @@ textSize=19sp
 textColor=#171A26
 textStyle=bold
 paddingTop=9dp</ppt>
-<event><eventItme type="clicki">uigo("detail.iyu")</eventItme></event>
+<event><eventItme type="clicki">sss.siteId="s1"
+uigo("site_detail.iyu")</eventItme></event>
 </View>
 <View id="12" did="9" type="TextView">
 <ppt>width=-1
@@ -116,7 +117,8 @@ text=✨  2.8k 人收藏                                         查看详情  �
 textSize=12sp
 textColor=#8B5CF6
 paddingTop=5dp</ppt>
-<event><eventItme type="clicki">uigo("detail.iyu")</eventItme></event>
+<event><eventItme type="clicki">sss.siteId="s1"
+uigo("site_detail.iyu")</eventItme></event>
 </View>
 <View id="14" did="3" type="TextView">
 <ppt>width=-1
@@ -145,7 +147,8 @@ gravity=center
 textSize=13sp
 textColor=#42465A
 background=#FFFFFF</ppt>
-<event><eventItme type="clicki">uigo("category.iyu")</eventItme></event>
+<event><eventItme type="clicki">sss.category="ai"
+uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="17" did="15" type="TextView">
 <ppt>width=0dp
@@ -157,7 +160,8 @@ textSize=13sp
 textColor=#42465A
 background=#FFFFFF
 layout_marginLeft=7dp</ppt>
-<event><eventItme type="clicki">uigo("category.iyu")</eventItme></event>
+<event><eventItme type="clicki">sss.category="design"
+uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="18" did="15" type="TextView">
 <ppt>width=0dp
@@ -169,7 +173,8 @@ textSize=13sp
 textColor=#42465A
 background=#FFFFFF
 layout_marginLeft=7dp</ppt>
-<event><eventItme type="clicki">uigo("category.iyu")</eventItme></event>
+<event><eventItme type="clicki">sss.category="dev"
+uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="19" did="3" type="TextView">
 <ppt>width=-1
@@ -180,7 +185,7 @@ textStyle=bold
 textColor=#171A26
 paddingTop=22dp
 paddingBottom=10dp</ppt>
-<event><eventItme type="clicki">uigo("category.iyu")</eventItme></event>
+<event><eventItme type="clicki">uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="20" did="3" type="CardView">
 <ppt>width=-1
@@ -188,7 +193,8 @@ height=-2
 app_CardcornerRadius=18dp
 cardBackgroundColor=#FFFFFF
 layout_marginBottom=9dp</ppt>
-<event><eventItme type="clicki">uigo("detail.iyu")</eventItme></event>
+<event><eventItme type="clicki">sss.siteId="s15"
+uigo("site_detail.iyu")</eventItme></event>
 </View>
 <View id="21" did="20" type="LinearLayout">
 <ppt>width=-1
@@ -217,7 +223,8 @@ text=GitHub · 全球开源代码托管平台
 textSize=13sp
 textColor=#303449
 paddingLeft=12dp</ppt>
-<event><eventItme type="clicki">uigo("detail.iyu")</eventItme></event>
+<event><eventItme type="clicki">sss.siteId="s15"
+uigo("site_detail.iyu")</eventItme></event>
 </View>
 <View id="24" did="21" type="TextView">
 <ppt>width=34dp
@@ -227,7 +234,8 @@ gravity=center
 textSize=21sp
 textColor=#F59E0B
 background=#FFF7E6</ppt>
-<event><eventItme type="clicki">fn md.tw("已加入收藏")</eventItme></event>
+<event><eventItme type="clicki">sss.siteId="s15"
+fn navdata.toggleFavorite(sss.siteId)</eventItme></event>
 </View>
 <View id="25" did="3" type="CardView">
 <ppt>width=-1
@@ -235,7 +243,8 @@ height=-2
 app_CardcornerRadius=18dp
 cardBackgroundColor=#FFFFFF
 layout_marginBottom=9dp</ppt>
-<event><eventItme type="clicki">uigo("detail.iyu")</eventItme></event>
+<event><eventItme type="clicki">sss.siteId="s35"
+uigo("site_detail.iyu")</eventItme></event>
 </View>
 <View id="26" did="25" type="LinearLayout">
 <ppt>width=-1
@@ -264,7 +273,8 @@ text=Notion · 笔记与项目管理
 textSize=13sp
 textColor=#303449
 paddingLeft=12dp</ppt>
-<event><eventItme type="clicki">uigo("detail.iyu")</eventItme></event>
+<event><eventItme type="clicki">sss.siteId="s35"
+uigo("site_detail.iyu")</eventItme></event>
 </View>
 <View id="29" did="26" type="TextView">
 <ppt>width=34dp
@@ -274,7 +284,8 @@ gravity=center
 textSize=21sp
 textColor=#F59E0B
 background=#FFF7E6</ppt>
-<event><eventItme type="clicki">fn md.tw("已加入收藏")</eventItme></event>
+<event><eventItme type="clicki">sss.siteId="s35"
+fn navdata.toggleFavorite(sss.siteId)</eventItme></event>
 </View>
 <View id="30" did="1" type="LinearLayout">
 <ppt>width=-1
@@ -322,7 +333,7 @@ text=◉ 动态
 gravity=center
 textSize=11sp
 textColor=#8B90A0</ppt>
-<event><eventItme type="clicki">uigo("feed.iyu")</eventItme></event>
+<event><eventItme type="clicki">uigo("feed_live.iyu")</eventItme></event>
 </View>
 <View id="35" did="30" type="TextView">
 <ppt>width=0dp
@@ -334,4 +345,4 @@ textSize=11sp
 textColor=#8B90A0</ppt>
 <event><eventItme type="clicki">uigo("mine.iyu")</eventItme></event>
 </View>
-<UIEventset></UIEventset>
+<UIEventset><eventItme type="loading">fn navdata.loadSession()</eventItme></UIEventset>

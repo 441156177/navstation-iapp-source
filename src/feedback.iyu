@@ -137,7 +137,7 @@ textSize=15sp
 textStyle=bold
 textColor=#FFFFFF
 background=#4F46E5</ppt>
-<event><eventItme type="clicki">fn md.tw("感谢反馈，正式提交需连接数据服务")</eventItme></event>
+<event><eventItme type="clicki">fn navdata.submitFeedback()</eventItme></event>
 </View>
 <View id="17" did="6" type="TextView">
 <ppt>width=-1

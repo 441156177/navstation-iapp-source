@@ -1,0 +1,121 @@
+<View id="1" did="0" type="LinearLayout">
+<ppt>width=-1
+height=-1
+orientation=vertical
+gravity=center
+background=#F5F6FA
+padding=22dp</ppt>
+<event></event>
+</View>
+<View id="2" did="1" type="TextView">
+<ppt>width=72dp
+height=72dp
+text=🧭
+gravity=center
+textSize=36sp
+textColor=#FFFFFF
+background=#4F46E5</ppt>
+<event></event>
+</View>
+<View id="3" did="1" type="TextView">
+<ppt>width=-1
+height=-2
+text=欢迎来到导航站
+textSize=22sp
+textStyle=bold
+textColor=#202337
+gravity=center
+paddingTop=12dp
+paddingBottom=18dp</ppt>
+<event></event>
+</View>
+<View id="4" did="1" type="CardView">
+<ppt>width=-1
+height=-2
+app_CardcornerRadius=22dp
+cardBackgroundColor=#FFFFFF</ppt>
+<event></event>
+</View>
+<View id="5" did="4" type="LinearLayout">
+<ppt>width=-1
+height=-2
+orientation=vertical
+padding=18dp</ppt>
+<event></event>
+</View>
+<View id="6" did="5" type="TextView">
+<ppt>width=-1
+height=-2
+text=本地账号 · 数据仅保存在本机
+textSize=12sp
+textColor=#858A9B
+gravity=center
+paddingBottom=14dp</ppt>
+<event></event>
+</View>
+<View id="8" did="5" type="EditText">
+<ppt>width=-1
+height=48dp
+hint=昵称
+textSize=14sp
+singleLine=true
+background=#F6F7FB
+paddingLeft=13dp
+layout_marginBottom=10dp</ppt>
+<event></event>
+</View>
+<View id="9" did="5" type="EditText">
+<ppt>width=-1
+height=48dp
+hint=密码
+textSize=14sp
+singleLine=true
+inputType=textPassword
+background=#F6F7FB
+paddingLeft=13dp
+layout_marginBottom=10dp</ppt>
+<event></event>
+</View>
+<View id="10" did="5" type="EditText">
+<ppt>width=-1
+height=48dp
+hint=注册时再次输入密码
+textSize=14sp
+singleLine=true
+inputType=textPassword
+background=#F6F7FB
+paddingLeft=13dp
+layout_marginBottom=14dp</ppt>
+<event></event>
+</View>
+<View id="11" did="5" type="Button">
+<ppt>width=-1
+height=48dp
+text=登录
+textSize=15sp
+textStyle=bold
+textColor=#FFFFFF
+background=#4F46E5</ppt>
+<event><eventItme type="clicki">fn navdata.loginLocal()</eventItme></event>
+</View>
+<View id="12" did="5" type="Button">
+<ppt>width=-1
+height=46dp
+text=创建本地账号
+textSize=14sp
+textColor=#4F46E5
+background=#EEF2FF
+layout_marginTop=8dp</ppt>
+<event><eventItme type="clicki">fn navdata.registerLocal()</eventItme></event>
+</View>
+<View id="13" did="1" type="TextView">
+<ppt>width=-1
+height=46dp
+text=‹  返回个人中心
+textSize=14sp
+textColor=#626779
+gravity=center
+layout_marginTop=14dp</ppt>
+<event><eventItme type="clicki">uigo("mine.iyu")</eventItme></event>
+</View>
+<UIEventset></UIEventset>

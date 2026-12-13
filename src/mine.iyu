@@ -60,7 +60,7 @@ gravity=center
 textSize=27sp
 textColor=#FFFFFF
 background=#8782F2</ppt>
-<event><eventItme type="clicki">uigo("auth.iyu")</eventItme></event>
+<event><eventItme type="clicki">uigo("auth_live.iyu")</eventItme></event>
 </View>
 <View id="9" did="7" type="LinearLayout">
 <ppt>width=0dp
@@ -77,7 +77,7 @@ text=欢迎来到导航站
 textSize=17sp
 textStyle=bold
 textColor=#FFFFFF</ppt>
-<event><eventItme type="clicki">uigo("auth.iyu")</eventItme></event>
+<event><eventItme type="clicki">uigo("auth_live.iyu")</eventItme></event>
 </View>
 <View id="11" did="9" type="TextView">
 <ppt>width=-1
@@ -86,7 +86,8 @@ text=登录 / 注册，开启收藏与同步
 textSize=11sp
 textColor=#E0E7FF
 paddingTop=5dp</ppt>
-<event><eventItme type="clicki">uigo("auth.iyu")</eventItme></event>
+<event><eventItme type="clicki">sss.siteMode="fav"
+uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="12" did="6" type="LinearLayout">
 <ppt>width=-1
@@ -157,7 +158,8 @@ text=⭐     我的收藏                                         ›
 textSize=14sp
 textColor=#303449
 gravity=center_vertical</ppt>
-<event><eventItme type="clicki">fn md.tw("登录后管理收藏")</eventItme></event>
+<event><eventItme type="clicki">sss.siteMode="fav"
+uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="20" did="18" type="TextView">
 <ppt>width=-1
@@ -265,7 +267,7 @@ text=◉ 动态
 gravity=center
 textSize=11sp
 textColor=#8B90A0</ppt>
-<event><eventItme type="clicki">uigo("feed.iyu")</eventItme></event>
+<event><eventItme type="clicki">uigo("feed_live.iyu")</eventItme></event>
 </View>
 <View id="33" did="28" type="TextView">
 <ppt>width=0dp
@@ -277,4 +279,9 @@ textSize=11sp
 textColor=#4F46E5</ppt>
 <event><eventItme type="clicki">uigo("mine.iyu")</eventItme></event>
 </View>
-<UIEventset></UIEventset>
+<UIEventset><eventItme type="loading">fn navdata.loadSession()
+f(sss.userKey!=null)
+{
+  us(10,"text",sss.user)
+  us(11,"text","本地账户 · 点击此处切换账号")
+}</eventItme></UIEventset>

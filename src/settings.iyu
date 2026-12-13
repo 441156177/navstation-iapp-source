@@ -200,4 +200,15 @@ gravity=center
 paddingTop=24dp</ppt>
 <event></event>
 </View>
+<View id="25" did="6" type="TextView">
+<ppt>width=-1
+height=48dp
+text=退出本地账号
+textSize=14sp
+textColor=#E11D48
+gravity=center
+background=#FFFFFF
+layout_marginTop=15dp</ppt>
+<event><eventItme type="clicki">fn navdata.logout()</eventItme></event>
+</View>
 <UIEventset></UIEventset>

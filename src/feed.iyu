@@ -251,7 +251,7 @@ text=◉ 动态
 gravity=center
 textSize=11sp
 textColor=#4F46E5</ppt>
-<event><eventItme type="clicki">uigo("feed.iyu")</eventItme></event>
+<event><eventItme type="clicki">uigo("feed_live.iyu")</eventItme></event>
 </View>
 <View id="29" did="24" type="TextView">
 <ppt>width=0dp

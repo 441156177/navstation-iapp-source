@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <title>导航站</title>
-<packageName>com.example.navstation</packageName>
+<packageName>com.navstation.discover</packageName>
 <versionName>1.0.0</versionName>
 <versionint>1</versionint>
 <sdk>21</sdk>

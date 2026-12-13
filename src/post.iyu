@@ -1,0 +1,79 @@
+<View id="1" did="0" type="LinearLayout">
+<ppt>width=-1
+height=-1
+orientation=vertical
+background=#F5F6FA</ppt>
+<event></event>
+</View>
+<View id="2" did="1" type="LinearLayout">
+<ppt>width=-1
+height=58dp
+orientation=horizontal
+gravity=center_vertical
+background=#FFFFFF
+paddingLeft=16dp</ppt>
+<event></event>
+</View>
+<View id="3" did="2" type="TextView">
+<ppt>width=44dp
+height=-1
+text=‹
+textSize=30sp
+textColor=#393D50
+gravity=center</ppt>
+<event><eventItme type="clicki">uigo("feed_live.iyu")</eventItme></event>
+</View>
+<View id="4" did="2" type="TextView">
+<ppt>width=-1
+height=-2
+text=发布动态
+textSize=18sp
+textStyle=bold
+textColor=#202337
+paddingLeft=6dp</ppt>
+<event></event>
+</View>
+<View id="5" did="1" type="ScrollView">
+<ppt>width=-1
+height=0
+layout_weight=1</ppt>
+<event></event>
+</View>
+<View id="6" did="5" type="LinearLayout">
+<ppt>width=-1
+height=-2
+orientation=vertical
+padding=18dp</ppt>
+<event></event>
+</View>
+<View id="7" did="6" type="EditText">
+<ppt>width=-1
+height=210dp
+hint=分享你的发现、经验或使用心得…
+textSize=15sp
+gravity=top
+background=#FFFFFF
+padding=14dp</ppt>
+<event></event>
+</View>
+<View id="8" did="6" type="TextView">
+<ppt>width=-1
+height=-2
+text=请友善交流，内容保存在本机
+textSize=12sp
+textColor=#8B90A0
+paddingTop=10dp
+paddingBottom=18dp</ppt>
+<event></event>
+</View>
+<View id="9" did="6" type="Button">
+<ppt>width=-1
+height=50dp
+text=发布动态
+textSize=15sp
+textStyle=bold
+textColor=#FFFFFF
+background=#4F46E5</ppt>
+<event><eventItme type="clicki">fn navdata.submitPost()</eventItme></event>
+</View>
+<UIEventset></UIEventset>

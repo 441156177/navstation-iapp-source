@@ -1,0 +1,546 @@
+fn loadSession()
+{
+  fr("$nav_session.txt",sss.userKey)
+  f(sss.userKey!=null)
+  {
+    fr("$nav_user_"+sss.userKey+".name",sss.user)
+    fr("$nav_user_"+sss.userKey+".avatar",sss.avatar)
+  }
+}
+end fn
+
+fn loadSites(target,mode)
+{
+  f(mode=="fav"&&sss.userKey==null)
+  {
+    fn md.tw("登录后查看收藏")
+    uigo("auth_live.iyu")
+    end fn
+  }
+  s listText=""
+  s rows=null
+  s item=null
+  ula(siteRows,null)
+  fr("@sites.json","utf-8",listText)
+  json(listText,siteRoot)
+  json(siteRoot,"list","sites",rows)
+  for(row;rows)
+  {
+    json(row,item)
+    json(item,"get","id",sid)
+    json(item,"get","name",name)
+    json(item,"get","url",url)
+    json(item,"get","cat",cat)
+    json(item,"get","desc",desc)
+    json(item,"get","likes",likes)
+    json(item,"get","views",views)
+    s include="true"
+    f(mode=="category"&&cat!=sss.category)
+    {
+      s include="false"
+    }
+    f(mode=="fav"||mode=="liked")
+    {
+      s wanted=""
+      f(mode=="fav")
+      {
+        fr("$nav_user_"+sss.userKey+".favs",wanted)
+      }
+      else
+      {
+        fr("$nav_user_"+sss.userKey+".likes",wanted)
+      }
+      ss("|"+sid+"|",token)
+      sr(wanted,token,"§",probe)
+      f(probe==wanted)
+      {
+        s include="false"
+      }
+    }
+    f(mode=="search")
+    {
+      f(name*?sss.query||desc*?sss.query||cat*?sss.query)
+      {
+        s include="true"
+      }
+      else
+      {
+        s include="false"
+      }
+    }
+    f(include=="true")
+    {
+      s categoryName=cat
+      f(cat=="ai"){s categoryName="AI 工具"}
+      else f(cat=="design"){s categoryName="设计素材"}
+      else f(cat=="dev"){s categoryName="开发工具"}
+      else f(cat=="media"){s categoryName="影视娱乐"}
+      else f(cat=="study"){s categoryName="学习教育"}
+      else f(cat=="office"){s categoryName="效率办公"}
+      else f(cat=="news"){s categoryName="社区资讯"}
+      else f(cat=="life"){s categoryName="生活服务"}
+      s icon=""
+      ssg(name,0,1,icon)
+      s fav="☆"
+      fr("$nav_user_"+sss.userKey+".favs",favData)
+      sr(favData,"|"+sid+"|","§",favCheck)
+      f(favCheck!=favData){s fav="★"}
+      ula(siteRows,1=null,3=icon,5=name,6=desc,7=categoryName,8=fav,10=sid,11=url,12=likes,13=views)
+    }
+  }
+  fr("$nav_custom_sites.jsonl",customText)
+  sl(customText,"\n",customRows)
+  for(row;customRows)
+  {
+    f(row!="")
+    {
+      json(row,item)
+      json(item,"get","id",sid)
+      json(item,"get","name",name)
+      json(item,"get","url",url)
+      json(item,"get","cat",cat)
+      json(item,"get","desc",desc)
+      json(item,"get","likes",likes)
+      json(item,"get","views",views)
+      s include="true"
+      f(mode=="category"&&cat!=sss.category)
+      {
+        s include="false"
+      }
+      f(mode=="search")
+      {
+        f(name*?sss.query||desc*?sss.query||cat*?sss.query)
+        {
+          s include="true"
+        }
+        else
+        {
+          s include="false"
+        }
+      }
+      f(mode=="fav"||mode=="liked")
+      {
+        s wanted=""
+        f(mode=="fav")
+        {
+          fr("$nav_user_"+sss.userKey+".favs",wanted)
+        }
+        else
+        {
+          fr("$nav_user_"+sss.userKey+".likes",wanted)
+        }
+        ss("|"+sid+"|",token)
+        sr(wanted,token,"§",probe)
+        f(probe==wanted)
+        {
+          s include="false"
+        }
+      }
+      f(mode=="mine"&&sss.userKey!=null)
+      {
+        json(item,"get","authorId",owner)
+        f(owner!=sss.userKey){s include="false"}
+      }
+      f(include=="true")
+      {
+        s categoryName=cat
+        s icon=""
+        ssg(name,0,1,icon)
+        s fav="☆"
+        fr("$nav_user_"+sss.userKey+".favs",favData)
+        sr(favData,"|"+sid+"|","§",favCheck)
+        f(favCheck!=favData){s fav="★"}
+        ula(siteRows,1=null,3=icon,5=name,6=desc,7=categoryName,8=fav,10=sid,11=url,12=likes,13=views)
+      }
+    }
+  }
+  uls(target,siteRows,"site_row.iyu",-1,-2)
+}
+end fn
+
+fn loadFeeds(target)
+{
+  ula(feedRows,null)
+  fr("@feeds.json","utf-8",feedText)
+  json(feedText,feedRoot)
+  json(feedRoot,"list","feeds",rows)
+  for(row;rows)
+  {
+    json(row,item)
+    json(item,"get","id",fid)
+    json(item,"get","uname",uname)
+    json(item,"get","avatar",avatar)
+    json(item,"get","type",ftype)
+    json(item,"get","content",content)
+    json(item,"get","siteId",sid)
+    json(item,"get","likes",likes)
+    f(content==null){s content="推荐了一个实用网站"}
+    ula(feedRows,1=null,4=avatar,5=uname,6=content,8=likes,9=fid,10=sid,11=ftype)
+  }
+  fr("$nav_custom_feeds.jsonl",customFeedText)
+  sl(customFeedText,"\n",customFeedRows)
+  for(row;customFeedRows)
+  {
+    f(row!="")
+    {
+      json(row,item)
+      json(item,"get","id",fid)
+      json(item,"get","uname",uname)
+      json(item,"get","avatar",avatar)
+      json(item,"get","content",content)
+      json(item,"get","siteId",sid)
+      json(item,"get","likes",likes)
+      ula(feedRows,1=null,4=avatar,5=uname,6=content,8=likes,9=fid,10=sid,11="post")
+    }
+  }
+  uls(target,feedRows,"feed_row.iyu",-1,-2)
+}
+end fn
+
+fn toggleFavorite(sid)
+{
+  f(sss.userKey==null)
+  {
+    fn md.tw("登录后即可收藏")
+    uigo("auth_live.iyu")
+  }
+  else
+  {
+    fr("$nav_user_"+sss.userKey+".favs",favs)
+    f(favs==null){s favs="|"}
+    ss("|"+sid+"|",token)
+    sr(favs,token,"§",probe)
+    f(probe==favs)
+    {
+      ss(favs+sid+"|",favs)
+      fn md.tw("已加入收藏")
+    }
+    else
+    {
+      sr(favs,token,"|",favs)
+      fn md.tw("已取消收藏")
+    }
+    fw("$nav_user_"+sss.userKey+".favs",favs)
+  }
+}
+end fn
+
+fn toggleLike(sid)
+{
+  f(sss.userKey==null)
+  {
+    fn md.tw("登录后即可点赞")
+    uigo("auth_live.iyu")
+  }
+  else
+  {
+    fr("$nav_user_"+sss.userKey+".likes",likes)
+    f(likes==null){s likes="|"}
+    ss("|"+sid+"|",token)
+    sr(likes,token,"§",probe)
+    f(probe==likes)
+    {
+      ss(likes+sid+"|",likes)
+      fn md.tw("已点赞")
+    }
+    else
+    {
+      sr(likes,token,"|",likes)
+      fn md.tw("已取消点赞")
+    }
+    fw("$nav_user_"+sss.userKey+".likes",likes)
+  }
+}
+end fn
+
+fn toggleFeedLike(fid)
+{
+  f(sss.userKey==null)
+  {
+    fn md.tw("登录后即可点赞")
+    uigo("auth_live.iyu")
+  }
+  else
+  {
+    fr("$nav_user_"+sss.userKey+".feedlikes",feedlikes)
+    f(feedlikes==null){s feedlikes="|"}
+    ss("|"+fid+"|",token)
+    sr(feedlikes,token,"§",probe)
+    f(probe==feedlikes)
+    {
+      ss(feedlikes+fid+"|",feedlikes)
+      fn md.tw("已点赞")
+    }
+    else
+    {
+      sr(feedlikes,token,"|",feedlikes)
+      fn md.tw("已取消点赞")
+    }
+    fw("$nav_user_"+sss.userKey+".feedlikes",feedlikes)
+  }
+}
+end fn
+
+fn renderDetail()
+{
+  fr("@sites.json","utf-8",seedText)
+  json(seedText,seedRoot)
+  json(seedRoot,"list","sites",rows)
+  for(row;rows)
+  {
+    json(row,item)
+    json(item,"get","id",sid)
+    f(sid==sss.siteId)
+    {
+      json(item,"get","name",sss.siteName)
+      json(item,"get","url",sss.siteUrl)
+      json(item,"get","cat",sss.siteCat)
+      json(item,"get","desc",sss.siteDesc)
+      json(item,"get","likes",sss.siteLikes)
+      json(item,"get","views",sss.siteViews)
+      json(item,"get","author",sss.siteAuthor)
+    }
+  }
+  fr("$nav_custom_sites.jsonl",customText)
+  sl(customText,"\n",customRows)
+  for(row;customRows)
+  {
+    f(row!="")
+    {
+      json(row,item)
+      json(item,"get","id",sid)
+      f(sid==sss.siteId)
+      {
+        json(item,"get","name",sss.siteName)
+        json(item,"get","url",sss.siteUrl)
+        json(item,"get","cat",sss.siteCat)
+        json(item,"get","desc",sss.siteDesc)
+        json(item,"get","likes",sss.siteLikes)
+        json(item,"get","views",sss.siteViews)
+        json(item,"get","author",sss.siteAuthor)
+      }
+    }
+  }
+  ufnsui()
+  {
+    us(10,"text",sss.siteName)
+    us(11,"text",sss.siteCat)
+    us(12,"text",sss.siteDesc)
+    us(13,"text",sss.siteUrl)
+    us(15,"text",sss.siteLikes)
+    us(16,"text",sss.siteViews)
+    us(17,"text",sss.siteAuthor)
+  }
+}
+end fn
+
+fn openSite(url)
+{
+  java(uri,null,"android.net.Uri.parse","String",url)
+  javanew(intent,"android.content.Intent","String","android.intent.action.VIEW")
+  java(null,intent,"android.content.Intent.setData","android.net.Uri",uri)
+  java(null,activity,"android.app.Activity.startActivity","android.content.Intent",intent)
+}
+end fn
+
+fn submitSite()
+{
+  gvs(st_vW,9,nameView)
+  ug(nameView,"text",name)
+  gvs(st_vW,11,urlView)
+  ug(urlView,"text",url)
+  gvs(st_vW,15,descView)
+  ug(descView,"text",desc)
+  gvs(st_vW,17,tagsView)
+  ug(tagsView,"text",tags)
+  strim(name,name)
+  strim(url,url)
+  strim(desc,desc)
+  strim(tags,tags)
+  f(name==null||url==null||name==""||url=="")
+  {
+    fn md.tw("请填写站点名称和网址")
+    end fn
+  }
+  f(url*?"http://*")
+  {
+  }
+  else f(url*?"https://*")
+  {
+  }
+  else
+  {
+    ss("https://"+url,url)
+  }
+  ssg(name,0,1,icon)
+  s safeName=name
+  s safeUrl=url
+  s safeDesc=desc
+  sr(safeName,"\"","",safeName)
+  sr(safeName,"\n"," ",safeName)
+  sr(safeUrl,"\"","",safeUrl)
+  sr(safeDesc,"\"","'",safeDesc)
+  sr(safeDesc,"\n"," ",safeDesc)
+  s safeTags=tags
+  f(safeTags==null||safeTags==""){s safeTags="推荐"}
+  sr(safeTags,"\"","",safeTags)
+  sr(safeTags,"\\","",safeTags)
+  sr(safeTags,"\n"," ",safeTags)
+  s id="u"+time()
+  s cat=sss.publishCat
+  f(cat==null){s cat="ai"}
+  ss("{\"id\":\""+id+"\",\"name\":\""+safeName+"\",\"url\":\""+safeUrl+"\",\"cat\":\""+cat+"\",\"desc\":\""+safeDesc+"\",\"tags\":\""+safeTags+"\",\"author\":\""+sss.user+"\",\"authorId\":\""+sss.userKey+"\",\"likes\":0,\"views\":0,\"createdAt\":"+time()+"}",record)
+  fr("$nav_custom_sites.jsonl",records)
+  f(records==null){ss(record,records)}
+  else{ss(records+"\n"+record,records)}
+  fw("$nav_custom_sites.jsonl",records)
+  fn md.tw("🎉 已收录，感谢分享")
+  uigo("main.iyu")
+}
+end fn
+
+fn submitPost()
+{
+  f(sss.userKey==null)
+  {
+    fn md.tw("请先登录")
+    uigo("auth_live.iyu")
+    end fn
+  }
+  gvs(st_vW,7,contentView)
+  ug(contentView,"text",content)
+  strim(content,content)
+  f(content==null||content=="")
+  {
+    fn md.tw("分享内容不能为空")
+    end fn
+  }
+  s safeContent=content
+  sr(safeContent,"\"","'",safeContent)
+  sr(safeContent,"\n"," ",safeContent)
+  s id="p"+time()
+  ss("{\"id\":\""+id+"\",\"uid\":\""+sss.userKey+"\",\"uname\":\""+sss.user+"\",\"avatar\":\""+sss.avatar+"\",\"type\":\"post\",\"content\":\""+safeContent+"\",\"siteId\":\"\",\"createdAt\":"+time()+",\"likes\":0}",record)
+  fr("$nav_custom_feeds.jsonl",records)
+  f(records==null){ss(record,records)}
+  else{ss(records+"\n"+record,records)}
+  fw("$nav_custom_feeds.jsonl",records)
+  fn md.tw("✅ 动态发布成功")
+  uigo("feed_live.iyu")
+}
+end fn
+
+fn registerLocal()
+{
+  gvs(st_vW,8,nameView)
+  ug(nameView,"text",name)
+  gvs(st_vW,9,passView)
+  ug(passView,"text",pass)
+  gvs(st_vW,10,pass2View)
+  ug(pass2View,"text",pass2)
+  strim(name,name)
+  f(name==null||name==""||pass==null||pass=="")
+  {
+    fn md.tw("请填写昵称和密码")
+    end fn
+  }
+  f(pass!=pass2)
+  {
+    fn md.tw("两次输入的密码不一致")
+    end fn
+  }
+  s key=name
+  sr(key,"/","_",key)
+  sr(key,"\\","_",key)
+  sr(key,"..","_",key)
+  ss("$nav_user_"+key+".pass",passPath)
+  fe(passPath,exists)
+  f(exists==true)
+  {
+    fn md.tw("该昵称已注册，请登录")
+    end fn
+  }
+  fw(passPath,pass)
+  fw("$nav_user_"+key+".name",name)
+  fw("$nav_user_"+key+".avatar","🐱")
+  fw("$nav_user_"+key+".favs","|")
+  fw("$nav_user_"+key+".likes","|")
+  fw("$nav_session.txt",key)
+  sss.userKey=key
+  sss.user=name
+  sss.avatar="🐱"
+  fn md.tw("🎉 注册成功，欢迎加入")
+  uigo("mine.iyu")
+}
+end fn
+
+fn loginLocal()
+{
+  gvs(st_vW,8,nameView)
+  ug(nameView,"text",name)
+  gvs(st_vW,9,passView)
+  ug(passView,"text",pass)
+  strim(name,name)
+  s key=name
+  sr(key,"/","_",key)
+  sr(key,"\\","_",key)
+  sr(key,"..","_",key)
+  fr("$nav_user_"+key+".pass",storedPass)
+  f(storedPass==null)
+  {
+    fn md.tw("昵称不存在，请先注册")
+    end fn
+  }
+  f(storedPass!=pass)
+  {
+    fn md.tw("密码不正确")
+    end fn
+  }
+  fr("$nav_user_"+key+".name",sss.user)
+  fr("$nav_user_"+key+".avatar",sss.avatar)
+  fw("$nav_session.txt",key)
+  sss.userKey=key
+  fn md.tw("👋 欢迎回来")
+  uigo("mine.iyu")
+}
+end fn
+
+fn logout()
+{
+  fw("$nav_session.txt","")
+  sss.userKey=null
+  sss.user=null
+  sss.avatar=null
+  fn md.tw("已退出登录")
+  uigo("mine.iyu")
+}
+end fn
+
+fn submitFeedback()
+{
+  gvs(st_vW,13,contentView)
+  ug(contentView,"text",content)
+  gvs(st_vW,15,contactView)
+  ug(contactView,"text",contact)
+  strim(content,content)
+  strim(contact,contact)
+  f(content==null||content=="")
+  {
+    fn md.tw("请填写反馈内容")
+    end fn
+  }
+  s safeContent=content
+  s safeContact=contact
+  sr(safeContent,"\"","'",safeContent)
+  sr(safeContent,"\n"," ",safeContent)
+  sr(safeContact,"\"","",safeContact)
+  sr(safeContact,"\n"," ",safeContact)
+  s id="f"+time()
+  ss("{\"id\":\""+id+"\",\"user\":\""+sss.user+"\",\"content\":\""+safeContent+"\",\"contact\":\""+safeContact+"\",\"createdAt\":"+time()+"}",record)
+  fr("$nav_feedback.jsonl",records)
+  f(records==null){ss(record,records)}
+  else{ss(records+"\n"+record,records)}
+  fw("$nav_feedback.jsonl",records)
+  fn md.tw("感谢反馈，已保存在本机")
+  uigo("mine.iyu")
+}
+end fn

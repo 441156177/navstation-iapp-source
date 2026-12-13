@@ -106,13 +106,56 @@ textColor=#555B6E
 paddingBottom=7dp</ppt>
 <event></event>
 </View>
-<View id="13" did="7" type="Spinner">
+<View id="13" did="7" type="TextView">
 <ppt>width=-1
 height=48dp
+text=🤖 AI 工具 · 点击切换分类
+textSize=13sp
+textColor=#454A5C
+gravity=center_vertical
 background=#F6F7FB
 paddingLeft=12dp
 layout_marginBottom=15dp</ppt>
-<event></event>
+<event><eventItme type="clicki">f(sss.publishCat==null||sss.publishCat=="ai")
+{
+  sss.publishCat="design"
+  us(13,"text","🎨 设计素材 · 点击切换分类")
+}
+else f(sss.publishCat=="design")
+{
+  sss.publishCat="dev"
+  us(13,"text","💻 开发工具 · 点击切换分类")
+}
+else f(sss.publishCat=="dev")
+{
+  sss.publishCat="media"
+  us(13,"text","🎬 影视娱乐 · 点击切换分类")
+}
+else f(sss.publishCat=="media")
+{
+  sss.publishCat="study"
+  us(13,"text","📚 学习教育 · 点击切换分类")
+}
+else f(sss.publishCat=="study")
+{
+  sss.publishCat="office"
+  us(13,"text","⚡ 效率办公 · 点击切换分类")
+}
+else f(sss.publishCat=="office")
+{
+  sss.publishCat="news"
+  us(13,"text","💬 社区资讯 · 点击切换分类")
+}
+else f(sss.publishCat=="news")
+{
+  sss.publishCat="life"
+  us(13,"text","🛍️ 生活服务 · 点击切换分类")
+}
+else
+{
+  sss.publishCat="ai"
+  us(13,"text","🤖 AI 工具 · 点击切换分类")
+}</eventItme></event>
 </View>
 <View id="14" did="7" type="TextView">
 <ppt>width=-1
@@ -164,7 +207,7 @@ textSize=15sp
 textStyle=bold
 textColor=#FFFFFF
 background=#4F46E5</ppt>
-<event><eventItme type="clicki">fn md.tw("请先填写站点名称与网址")</eventItme></event>
+<event><eventItme type="clicki">fn navdata.submitSite()</eventItme></event>
 </View>
 <View id="19" did="1" type="LinearLayout">
 <ppt>width=-1
@@ -212,7 +255,7 @@ text=◉ 动态
 gravity=center
 textSize=11sp
 textColor=#8B90A0</ppt>
-<event><eventItme type="clicki">uigo("feed.iyu")</eventItme></event>
+<event><eventItme type="clicki">uigo("feed_live.iyu")</eventItme></event>
 </View>
 <View id="24" did="19" type="TextView">
 <ppt>width=0dp

@@ -80,7 +80,8 @@ height=-2
 text=08 个  ›
 textSize=12sp
 textColor=#81879A</ppt>
-<event><eventItme type="clicki">uigo("detail.iyu")</eventItme></event>
+<event><eventItme type="clicki">sss.category="ai"
+uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="11" did="4" type="CardView">
 <ppt>width=-1
@@ -123,7 +124,8 @@ height=-2
 text=07 个  ›
 textSize=12sp
 textColor=#81879A</ppt>
-<event><eventItme type="clicki">uigo("detail.iyu")</eventItme></event>
+<event><eventItme type="clicki">sss.category="design"
+uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="16" did="4" type="CardView">
 <ppt>width=-1
@@ -166,7 +168,8 @@ height=-2
 text=07 个  ›
 textSize=12sp
 textColor=#81879A</ppt>
-<event><eventItme type="clicki">uigo("detail.iyu")</eventItme></event>
+<event><eventItme type="clicki">sss.category="dev"
+uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="21" did="4" type="CardView">
 <ppt>width=-1
@@ -209,7 +212,8 @@ height=-2
 text=07 个  ›
 textSize=12sp
 textColor=#81879A</ppt>
-<event><eventItme type="clicki">uigo("detail.iyu")</eventItme></event>
+<event><eventItme type="clicki">sss.category="media"
+uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="26" did="4" type="CardView">
 <ppt>width=-1
@@ -252,7 +256,143 @@ height=-2
 text=06 个  ›
 textSize=12sp
 textColor=#81879A</ppt>
-<event><eventItme type="clicki">uigo("detail.iyu")</eventItme></event>
+<event><eventItme type="clicki">sss.category="study"
+uigo("sites.iyu")</eventItme></event>
+</View>
+<View id="37" did="4" type="CardView">
+<ppt>width=-1
+height=-2
+app_CardcornerRadius=18dp
+cardBackgroundColor=#FFFFFF
+layout_marginBottom=12dp</ppt>
+<event><eventItme type="clicki">sss.category="office"
+uigo("sites.iyu")</eventItme></event>
+</View>
+<View id="38" did="37" type="LinearLayout">
+<ppt>width=-1
+height=72dp
+orientation=horizontal
+gravity=center_vertical
+padding=14dp</ppt>
+<event></event>
+</View>
+<View id="39" did="38" type="TextView">
+<ppt>width=46dp
+height=46dp
+text=⚡
+gravity=center
+textSize=22sp
+background=#FFFBEB</ppt>
+<event></event>
+</View>
+<View id="40" did="38" type="TextView">
+<ppt>width=0dp
+height=-2
+layout_weight=1
+text=效率办公 · 文档 / 协作 / 工具
+textSize=14sp
+textColor=#292D3E
+paddingLeft=12dp</ppt>
+<event></event>
+</View>
+<View id="41" did="38" type="TextView">
+<ppt>width=-2
+height=-2
+text=效率办公  ›
+textSize=12sp
+textColor=#81879A</ppt>
+<event><eventItme type="clicki">sss.category="office"
+uigo("sites.iyu")</eventItme></event>
+</View>
+<View id="42" did="4" type="CardView">
+<ppt>width=-1
+height=-2
+app_CardcornerRadius=18dp
+cardBackgroundColor=#FFFFFF
+layout_marginBottom=12dp</ppt>
+<event><eventItme type="clicki">sss.category="news"
+uigo("sites.iyu")</eventItme></event>
+</View>
+<View id="43" did="42" type="LinearLayout">
+<ppt>width=-1
+height=72dp
+orientation=horizontal
+gravity=center_vertical
+padding=14dp</ppt>
+<event></event>
+</View>
+<View id="44" did="43" type="TextView">
+<ppt>width=46dp
+height=46dp
+text=💬
+gravity=center
+textSize=22sp
+background=#FDF2F8</ppt>
+<event></event>
+</View>
+<View id="45" did="43" type="TextView">
+<ppt>width=0dp
+height=-2
+layout_weight=1
+text=社区资讯 · 社区 / 新闻 / 交流
+textSize=14sp
+textColor=#292D3E
+paddingLeft=12dp</ppt>
+<event></event>
+</View>
+<View id="46" did="43" type="TextView">
+<ppt>width=-2
+height=-2
+text=社区资讯  ›
+textSize=12sp
+textColor=#81879A</ppt>
+<event><eventItme type="clicki">sss.category="news"
+uigo("sites.iyu")</eventItme></event>
+</View>
+<View id="47" did="4" type="CardView">
+<ppt>width=-1
+height=-2
+app_CardcornerRadius=18dp
+cardBackgroundColor=#FFFFFF
+layout_marginBottom=12dp</ppt>
+<event><eventItme type="clicki">sss.category="life"
+uigo("sites.iyu")</eventItme></event>
+</View>
+<View id="48" did="47" type="LinearLayout">
+<ppt>width=-1
+height=72dp
+orientation=horizontal
+gravity=center_vertical
+padding=14dp</ppt>
+<event></event>
+</View>
+<View id="49" did="48" type="TextView">
+<ppt>width=46dp
+height=46dp
+text=🛍️
+gravity=center
+textSize=22sp
+background=#ECFDF5</ppt>
+<event></event>
+</View>
+<View id="50" did="48" type="TextView">
+<ppt>width=0dp
+height=-2
+layout_weight=1
+text=生活服务 · 购物 / 出行 / 实用
+textSize=14sp
+textColor=#292D3E
+paddingLeft=12dp</ppt>
+<event></event>
+</View>
+<View id="51" did="48" type="TextView">
+<ppt>width=-2
+height=-2
+text=生活服务  ›
+textSize=12sp
+textColor=#81879A</ppt>
+<event><eventItme type="clicki">sss.category="life"
+uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="31" did="1" type="LinearLayout">
 <ppt>width=-1
@@ -300,7 +440,7 @@ text=◉ 动态
 gravity=center
 textSize=11sp
 textColor=#8B90A0</ppt>
-<event><eventItme type="clicki">uigo("feed.iyu")</eventItme></event>
+<event><eventItme type="clicki">uigo("feed_live.iyu")</eventItme></event>
 </View>
 <View id="36" did="31" type="TextView">
 <ppt>width=0dp

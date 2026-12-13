@@ -1,0 +1,99 @@
+<View id="1" did="0" type="CardView">
+<ppt>width=-1
+height=-2
+app_CardcornerRadius=18dp
+cardBackgroundColor=#FFFFFF
+layout_marginBottom=10dp</ppt>
+<event></event>
+</View>
+<View id="2" did="1" type="LinearLayout">
+<ppt>width=-1
+height=-2
+orientation=vertical
+padding=14dp</ppt>
+<event></event>
+</View>
+<View id="3" did="2" type="LinearLayout">
+<ppt>width=-1
+height=-2
+orientation=horizontal
+gravity=center_vertical</ppt>
+<event></event>
+</View>
+<View id="4" did="3" type="TextView">
+<ppt>width=40dp
+height=40dp
+text=👤
+gravity=center
+textSize=15sp
+textColor=#FFFFFF
+background=#6366F1</ppt>
+<event></event>
+</View>
+<View id="5" did="3" type="TextView">
+<ppt>width=0dp
+height=-2
+layout_weight=1
+text=站点发现者
+textSize=13sp
+textStyle=bold
+textColor=#292D3E
+paddingLeft=10dp</ppt>
+<event></event>
+</View>
+<View id="6" did="2" type="TextView">
+<ppt>width=-1
+height=-2
+text=分享了一条动态
+textSize=14sp
+textColor=#454A5C
+paddingTop=13dp
+paddingBottom=13dp</ppt>
+<event><eventItme type="clicki">ulag(st_vW,10,sss.siteId)
+f(sss.siteId!=null&amp;&amp;sss.siteId!="")
+{
+  uigo("site_detail.iyu")
+}</eventItme></event>
+</View>
+<View id="7" did="2" type="TextView">
+<ppt>width=-1
+height=1dp
+text=
+background=#F0F1F5
+visibility=gone</ppt>
+<event></event>
+</View>
+<View id="8" did="2" type="TextView">
+<ppt>width=-1
+height=-2
+text=♡ 0
+textSize=12sp
+textColor=#858A9B
+gravity=right
+paddingTop=4dp</ppt>
+<event><eventItme type="clicki">ulag(st_vW,9,sss.feedId)
+fn navdata.toggleFeedLike(sss.feedId)</eventItme></event>
+</View>
+<View id="9" did="2" type="TextView">
+<ppt>width=1dp
+height=1dp
+text=
+visibility=gone</ppt>
+<event><eventItme type="clicki">ulag(st_vW,9,sss.feedId)
+fn navdata.toggleFeedLike(sss.feedId)</eventItme></event>
+</View>
+<View id="10" did="2" type="TextView">
+<ppt>width=1dp
+height=1dp
+text=
+visibility=gone</ppt>
+<event></event>
+</View>
+<View id="11" did="2" type="TextView">
+<ppt>width=1dp
+height=1dp
+text=
+visibility=gone</ppt>
+<event></event>
+</View>
+<UIEventset></UIEventset>

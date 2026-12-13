@@ -1,0 +1,127 @@
+<View id="1" did="0" type="CardView">
+<ppt>width=-1
+height=-2
+app_CardcornerRadius=18dp
+cardBackgroundColor=#FFFFFF
+layout_marginBottom=9dp
+layout_marginLeft=2dp
+layout_marginRight=2dp</ppt>
+<event></event>
+</View>
+<View id="2" did="1" type="LinearLayout">
+<ppt>width=-1
+height=76dp
+orientation=horizontal
+gravity=center_vertical
+padding=12dp</ppt>
+<event><eventItme type="clicki">ulag(st_vW,10,sss.siteId)
+ulag(st_vW,11,sss.siteUrl)
+uigo("site_detail.iyu")</eventItme></event>
+</View>
+<View id="3" did="2" type="TextView">
+<ppt>width=46dp
+height=46dp
+text=A
+gravity=center
+textSize=18sp
+textStyle=bold
+textColor=#FFFFFF
+background=#6366F1</ppt>
+<event></event>
+</View>
+<View id="4" did="2" type="LinearLayout">
+<ppt>width=0dp
+height=-2
+layout_weight=1
+orientation=vertical
+paddingLeft=11dp</ppt>
+<event></event>
+</View>
+<View id="5" did="4" type="TextView">
+<ppt>width=-1
+height=-2
+text=ChatGPT
+textSize=14sp
+textStyle=bold
+textColor=#202337
+singleLine=true
+ellipsize=end</ppt>
+<event><eventItme type="clicki">ulag(st_vW,10,sss.siteId)
+ulag(st_vW,11,sss.siteUrl)
+uigo("site_detail.iyu")</eventItme></event>
+</View>
+<View id="6" did="4" type="TextView">
+<ppt>width=-1
+height=-2
+text=全能 AI 助手
+textSize=11sp
+textColor=#8B90A0
+paddingTop=4dp
+singleLine=true
+ellipsize=end</ppt>
+<event><eventItme type="clicki">gvs(st_vW,6,sss.siteId)
+gvs(st_vW,7,sss.siteUrl)
+uigo("site_detail.iyu")</eventItme></event>
+</View>
+<View id="7" did="4" type="TextView">
+<ppt>width=-1
+height=-2
+text=AI 工具  ·  2.8k 喜欢
+textSize=10sp
+textColor=#9B87F5
+paddingTop=4dp</ppt>
+<event></event>
+</View>
+<View id="8" did="2" type="TextView">
+<ppt>width=38dp
+height=38dp
+text=☆
+gravity=center
+textSize=21sp
+textColor=#F59E0B
+background=#FFF7E6</ppt>
+<event><eventItme type="clicki">ulag(st_vW,10,sss.siteId)
+fn navdata.toggleFavorite(sss.siteId)
+uigo("sites.iyu")</eventItme></event>
+</View>
+<View id="9" did="2" type="TextView">
+<ppt>width=-2
+height=-2
+text=↗
+textSize=18sp
+textStyle=bold
+textColor=#4F46E5
+paddingLeft=9dp
+paddingRight=3dp</ppt>
+<event><eventItme type="clicki">ulag(st_vW,11,sss.siteUrl)
+fn navdata.openSite(sss.siteUrl)</eventItme></event>
+</View>
+<View id="10" did="2" type="TextView">
+<ppt>width=1dp
+height=1dp
+text=
+visibility=gone</ppt>
+<event></event>
+</View>
+<View id="11" did="2" type="TextView">
+<ppt>width=1dp
+height=1dp
+text=
+visibility=gone</ppt>
+<event></event>
+</View>
+<View id="12" did="2" type="TextView">
+<ppt>width=1dp
+height=1dp
+text=
+visibility=gone</ppt>
+<event></event>
+</View>
+<View id="13" did="2" type="TextView">
+<ppt>width=1dp
+height=1dp
+text=
+visibility=gone</ppt>
+<event></event>
+</View>
+<UIEventset></UIEventset>
