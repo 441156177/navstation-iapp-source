@@ -1,0 +1,337 @@
+<View id="1" did="0" type="LinearLayout">
+<ppt>width=-1
+height=-1
+orientation=vertical
+background=#F5F6FA</ppt>
+<event></event>
+</View>
+<View id="2" did="1" type="ScrollView">
+<ppt>width=-1
+height=0
+layout_weight=1
+fillViewport=true</ppt>
+<event></event>
+</View>
+<View id="3" did="2" type="LinearLayout">
+<ppt>width=-1
+height=-2
+orientation=vertical
+padding=18dp</ppt>
+<event></event>
+</View>
+<View id="4" did="3" type="TextView">
+<ppt>width=-1
+height=-2
+text=🧭  导航站
+textSize=23sp
+textStyle=bold
+textColor=#FFFFFF
+background=#4F46E5
+padding=16dp</ppt>
+<event></event>
+</View>
+<View id="5" did="3" type="TextView">
+<ppt>width=-1
+height=-2
+text=发现值得收藏的好网站
+textSize=13sp
+textColor=#E0E7FF
+background=#4F46E5
+paddingLeft=16dp
+paddingRight=16dp
+paddingBottom=16dp</ppt>
+<event></event>
+</View>
+<View id="6" did="3" type="EditText">
+<ppt>width=-1
+height=50dp
+hint=搜索站点、标签、简介…
+textSize=14sp
+singleLine=true
+background=#FFFFFF
+paddingLeft=16dp
+paddingRight=16dp
+layout_marginTop=15dp</ppt>
+<event></event>
+</View>
+<View id="7" did="3" type="TextView">
+<ppt>width=-1
+height=-2
+text=✨  为你精选
+textSize=17sp
+textStyle=bold
+textColor=#171A26
+paddingTop=23dp
+paddingBottom=10dp</ppt>
+<event></event>
+</View>
+<View id="8" did="3" type="CardView">
+<ppt>width=-1
+height=-2
+app_CardcornerRadius=20dp
+cardBackgroundColor=#FFFFFF
+layout_marginBottom=10dp</ppt>
+<event></event>
+</View>
+<View id="9" did="8" type="LinearLayout">
+<ppt>width=-1
+height=-2
+orientation=vertical
+padding=16dp</ppt>
+<event></event>
+</View>
+<View id="10" did="9" type="TextView">
+<ppt>width=-1
+height=-2
+text=🔥  今日热门
+textSize=13sp
+textColor=#6366F1
+textStyle=bold</ppt>
+<event></event>
+</View>
+<View id="11" did="9" type="TextView">
+<ppt>width=-1
+height=-2
+text=ChatGPT
+textSize=19sp
+textColor=#171A26
+textStyle=bold
+paddingTop=9dp</ppt>
+<event><eventItme type="clicki">uigo("detail.iyu")</eventItme></event>
+</View>
+<View id="12" did="9" type="TextView">
+<ppt>width=-1
+height=-2
+text=全能 AI 助手 · 写作、编程、答疑
+textSize=13sp
+textColor=#7B8191
+paddingTop=5dp
+paddingBottom=8dp</ppt>
+<event></event>
+</View>
+<View id="13" did="9" type="TextView">
+<ppt>width=-1
+height=-2
+text=✨  2.8k 人收藏                                         查看详情  ›
+textSize=12sp
+textColor=#8B5CF6
+paddingTop=5dp</ppt>
+<event><eventItme type="clicki">uigo("detail.iyu")</eventItme></event>
+</View>
+<View id="14" did="3" type="TextView">
+<ppt>width=-1
+height=-2
+text=快捷分类
+textSize=17sp
+textStyle=bold
+textColor=#171A26
+paddingTop=17dp
+paddingBottom=10dp</ppt>
+<event></event>
+</View>
+<View id="15" did="3" type="LinearLayout">
+<ppt>width=-1
+height=-2
+orientation=horizontal
+gravity=center_vertical</ppt>
+<event></event>
+</View>
+<View id="16" did="15" type="TextView">
+<ppt>width=0dp
+height=74dp
+layout_weight=1
+text=🤖 AI 工具
+gravity=center
+textSize=13sp
+textColor=#42465A
+background=#FFFFFF</ppt>
+<event><eventItme type="clicki">uigo("category.iyu")</eventItme></event>
+</View>
+<View id="17" did="15" type="TextView">
+<ppt>width=0dp
+height=74dp
+layout_weight=1
+text=🎨 设计
+gravity=center
+textSize=13sp
+textColor=#42465A
+background=#FFFFFF
+layout_marginLeft=7dp</ppt>
+<event><eventItme type="clicki">uigo("category.iyu")</eventItme></event>
+</View>
+<View id="18" did="15" type="TextView">
+<ppt>width=0dp
+height=74dp
+layout_weight=1
+text=💻 开发
+gravity=center
+textSize=13sp
+textColor=#42465A
+background=#FFFFFF
+layout_marginLeft=7dp</ppt>
+<event><eventItme type="clicki">uigo("category.iyu")</eventItme></event>
+</View>
+<View id="19" did="3" type="TextView">
+<ppt>width=-1
+height=-2
+text=最近收录                         全部站点  ›
+textSize=17sp
+textStyle=bold
+textColor=#171A26
+paddingTop=22dp
+paddingBottom=10dp</ppt>
+<event><eventItme type="clicki">uigo("category.iyu")</eventItme></event>
+</View>
+<View id="20" did="3" type="CardView">
+<ppt>width=-1
+height=-2
+app_CardcornerRadius=18dp
+cardBackgroundColor=#FFFFFF
+layout_marginBottom=9dp</ppt>
+<event><eventItme type="clicki">uigo("detail.iyu")</eventItme></event>
+</View>
+<View id="21" did="20" type="LinearLayout">
+<ppt>width=-1
+height=72dp
+orientation=horizontal
+gravity=center_vertical
+padding=12dp</ppt>
+<event></event>
+</View>
+<View id="22" did="21" type="TextView">
+<ppt>width=46dp
+height=46dp
+text=G
+gravity=center
+textSize=20sp
+textStyle=bold
+textColor=#FFFFFF
+background=#4F46E5</ppt>
+<event></event>
+</View>
+<View id="23" did="21" type="TextView">
+<ppt>width=0dp
+height=-2
+layout_weight=1
+text=GitHub · 全球开源代码托管平台
+textSize=13sp
+textColor=#303449
+paddingLeft=12dp</ppt>
+<event><eventItme type="clicki">uigo("detail.iyu")</eventItme></event>
+</View>
+<View id="24" did="21" type="TextView">
+<ppt>width=34dp
+height=34dp
+text=☆
+gravity=center
+textSize=21sp
+textColor=#F59E0B
+background=#FFF7E6</ppt>
+<event><eventItme type="clicki">fn md.tw("已加入收藏")</eventItme></event>
+</View>
+<View id="25" did="3" type="CardView">
+<ppt>width=-1
+height=-2
+app_CardcornerRadius=18dp
+cardBackgroundColor=#FFFFFF
+layout_marginBottom=9dp</ppt>
+<event><eventItme type="clicki">uigo("detail.iyu")</eventItme></event>
+</View>
+<View id="26" did="25" type="LinearLayout">
+<ppt>width=-1
+height=72dp
+orientation=horizontal
+gravity=center_vertical
+padding=12dp</ppt>
+<event></event>
+</View>
+<View id="27" did="26" type="TextView">
+<ppt>width=46dp
+height=46dp
+text=N
+gravity=center
+textSize=20sp
+textStyle=bold
+textColor=#FFFFFF
+background=#0EA5E9</ppt>
+<event></event>
+</View>
+<View id="28" did="26" type="TextView">
+<ppt>width=0dp
+height=-2
+layout_weight=1
+text=Notion · 笔记与项目管理
+textSize=13sp
+textColor=#303449
+paddingLeft=12dp</ppt>
+<event><eventItme type="clicki">uigo("detail.iyu")</eventItme></event>
+</View>
+<View id="29" did="26" type="TextView">
+<ppt>width=34dp
+height=34dp
+text=☆
+gravity=center
+textSize=21sp
+textColor=#F59E0B
+background=#FFF7E6</ppt>
+<event><eventItme type="clicki">fn md.tw("已加入收藏")</eventItme></event>
+</View>
+<View id="30" did="1" type="LinearLayout">
+<ppt>width=-1
+height=62dp
+orientation=horizontal
+gravity=center_vertical
+background=#FFFFFF</ppt>
+<event></event>
+</View>
+<View id="31" did="30" type="TextView">
+<ppt>width=0dp
+height=-1
+layout_weight=1
+text=⌂ 首页
+gravity=center
+textSize=11sp
+textColor=#4F46E5</ppt>
+<event><eventItme type="clicki">uigo("main.iyu")</eventItme></event>
+</View>
+<View id="32" did="30" type="TextView">
+<ppt>width=0dp
+height=-1
+layout_weight=1
+text=▦ 分类
+gravity=center
+textSize=11sp
+textColor=#8B90A0</ppt>
+<event><eventItme type="clicki">uigo("category.iyu")</eventItme></event>
+</View>
+<View id="33" did="30" type="TextView">
+<ppt>width=0dp
+height=-1
+layout_weight=1
+text=＋ 发布
+gravity=center
+textSize=11sp
+textColor=#8B90A0</ppt>
+<event><eventItme type="clicki">uigo("publish.iyu")</eventItme></event>
+</View>
+<View id="34" did="30" type="TextView">
+<ppt>width=0dp
+height=-1
+layout_weight=1
+text=◉ 动态
+gravity=center
+textSize=11sp
+textColor=#8B90A0</ppt>
+<event><eventItme type="clicki">uigo("feed.iyu")</eventItme></event>
+</View>
+<View id="35" did="30" type="TextView">
+<ppt>width=0dp
+height=-1
+layout_weight=1
+text=♙ 我的
+gravity=center
+textSize=11sp
+textColor=#8B90A0</ppt>
+<event><eventItme type="clicki">uigo("mine.iyu")</eventItme></event>
+</View>
+<UIEventset></UIEventset>

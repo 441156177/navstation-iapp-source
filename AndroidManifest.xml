@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<title>导航站</title>
+<packageName>com.example.navstation</packageName>
+<versionName>1.0.0</versionName>
+<versionint>1</versionint>
+<sdk>21</sdk>
+<yuv>3</yuv>
+<remark>原生界面导航与站点收藏</remark>
+<Permissions>android.permission.INTERNET</Permissions>
+<createTime>2026-12-13 00:00:00</createTime>
+<upTime>2026-12-13 00:00:00</upTime><manifest></manifest><application></application>

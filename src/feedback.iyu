@@ -1,0 +1,152 @@
+<View id="1" did="0" type="LinearLayout">
+<ppt>width=-1
+height=-1
+orientation=vertical
+background=#F5F6FA</ppt>
+<event></event>
+</View>
+<View id="2" did="1" type="LinearLayout">
+<ppt>width=-1
+height=58dp
+orientation=horizontal
+gravity=center_vertical
+background=#FFFFFF
+paddingLeft=16dp</ppt>
+<event></event>
+</View>
+<View id="3" did="2" type="TextView">
+<ppt>width=44dp
+height=-1
+text=‹
+textSize=32sp
+textColor=#393D50
+gravity=center</ppt>
+<event><eventItme type="clicki">uigo("mine.iyu")</eventItme></event>
+</View>
+<View id="4" did="2" type="TextView">
+<ppt>width=-1
+height=-2
+text=意见反馈
+textSize=18sp
+textStyle=bold
+textColor=#202337
+paddingLeft=6dp</ppt>
+<event></event>
+</View>
+<View id="5" did="1" type="ScrollView">
+<ppt>width=-1
+height=0
+layout_weight=1</ppt>
+<event></event>
+</View>
+<View id="6" did="5" type="LinearLayout">
+<ppt>width=-1
+height=-2
+orientation=vertical
+padding=18dp</ppt>
+<event></event>
+</View>
+<View id="7" did="6" type="TextView">
+<ppt>width=-1
+height=-2
+text=你的建议，会让导航站变得更好
+textSize=14sp
+textColor=#777D8F
+paddingBottom=14dp</ppt>
+<event></event>
+</View>
+<View id="8" did="6" type="CardView">
+<ppt>width=-1
+height=-2
+app_CardcornerRadius=22dp
+cardBackgroundColor=#FFFFFF</ppt>
+<event></event>
+</View>
+<View id="9" did="8" type="LinearLayout">
+<ppt>width=-1
+height=-2
+orientation=vertical
+padding=18dp</ppt>
+<event></event>
+</View>
+<View id="10" did="9" type="TextView">
+<ppt>width=-1
+height=-2
+text=反馈类型
+textSize=13sp
+textStyle=bold
+textColor=#555B6E
+paddingBottom=10dp</ppt>
+<event></event>
+</View>
+<View id="11" did="9" type="Spinner">
+<ppt>width=-1
+height=46dp
+background=#F6F7FB
+paddingLeft=12dp
+layout_marginBottom=16dp</ppt>
+<event></event>
+</View>
+<View id="12" did="9" type="TextView">
+<ppt>width=-1
+height=-2
+text=反馈内容
+textSize=13sp
+textStyle=bold
+textColor=#555B6E
+paddingBottom=8dp</ppt>
+<event></event>
+</View>
+<View id="13" did="9" type="EditText">
+<ppt>width=-1
+height=150dp
+hint=请描述你遇到的问题或建议…
+textSize=14sp
+gravity=top
+background=#F6F7FB
+padding=12dp
+layout_marginBottom=15dp</ppt>
+<event></event>
+</View>
+<View id="14" did="9" type="TextView">
+<ppt>width=-1
+height=-2
+text=联系方式（选填）
+textSize=13sp
+textStyle=bold
+textColor=#555B6E
+paddingBottom=8dp</ppt>
+<event></event>
+</View>
+<View id="15" did="9" type="EditText">
+<ppt>width=-1
+height=48dp
+hint=邮箱 / 微信 / QQ
+textSize=14sp
+singleLine=true
+background=#F6F7FB
+paddingLeft=13dp
+layout_marginBottom=18dp</ppt>
+<event></event>
+</View>
+<View id="16" did="9" type="Button">
+<ppt>width=-1
+height=50dp
+text=提交反馈
+textSize=15sp
+textStyle=bold
+textColor=#FFFFFF
+background=#4F46E5</ppt>
+<event><eventItme type="clicki">fn md.tw("感谢反馈，正式提交需连接数据服务")</eventItme></event>
+</View>
+<View id="17" did="6" type="TextView">
+<ppt>width=-1
+height=-2
+text=反馈会帮助我们持续改进产品体验
+textSize=11sp
+textColor=#A1A5B2
+gravity=center
+paddingTop=20dp</ppt>
+<event></event>
+</View>
+<UIEventset></UIEventset>

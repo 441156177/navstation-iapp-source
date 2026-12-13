@@ -1,0 +1,234 @@
+<View id="1" did="0" type="LinearLayout">
+<ppt>width=-1
+height=-1
+orientation=vertical
+background=#F5F6FA</ppt>
+<event></event>
+</View>
+<View id="2" did="1" type="LinearLayout">
+<ppt>width=-1
+height=58dp
+orientation=horizontal
+gravity=center_vertical
+background=#FFFFFF
+paddingLeft=16dp</ppt>
+<event></event>
+</View>
+<View id="3" did="2" type="TextView">
+<ppt>width=44dp
+height=-1
+text=‹
+textSize=32sp
+textColor=#393D50
+gravity=center</ppt>
+<event><eventItme type="clicki">uigo("main.iyu")</eventItme></event>
+</View>
+<View id="4" did="2" type="TextView">
+<ppt>width=-1
+height=-2
+text=站点详情
+textSize=18sp
+textStyle=bold
+textColor=#202337
+paddingLeft=6dp</ppt>
+<event></event>
+</View>
+<View id="5" did="1" type="ScrollView">
+<ppt>width=-1
+height=0
+layout_weight=1</ppt>
+<event></event>
+</View>
+<View id="6" did="5" type="LinearLayout">
+<ppt>width=-1
+height=-2
+orientation=vertical
+padding=18dp</ppt>
+<event></event>
+</View>
+<View id="7" did="6" type="CardView">
+<ppt>width=-1
+height=-2
+app_CardcornerRadius=24dp
+cardBackgroundColor=#FFFFFF</ppt>
+<event></event>
+</View>
+<View id="8" did="7" type="LinearLayout">
+<ppt>width=-1
+height=-2
+orientation=vertical
+gravity=center
+padding=22dp</ppt>
+<event></event>
+</View>
+<View id="9" did="8" type="TextView">
+<ppt>width=76dp
+height=76dp
+text=C
+gravity=center
+textSize=34sp
+textStyle=bold
+textColor=#FFFFFF
+background=#4F46E5</ppt>
+<event></event>
+</View>
+<View id="10" did="8" type="TextView">
+<ppt>width=-1
+height=-2
+text=ChatGPT
+textSize=22sp
+textStyle=bold
+textColor=#202337
+gravity=center
+paddingTop=14dp</ppt>
+<event></event>
+</View>
+<View id="11" did="8" type="TextView">
+<ppt>width=-2
+height=28dp
+text=🤖  AI 工具
+textSize=12sp
+textColor=#5B54E8
+gravity=center
+background=#EEF2FF
+paddingLeft=12dp
+paddingRight=12dp
+layout_marginTop=8dp</ppt>
+<event></event>
+</View>
+<View id="12" did="6" type="TextView">
+<ppt>width=-1
+height=-2
+text=OpenAI 出品的全能对话式 AI 助手，写作、编程、答疑样样在行。
+textSize=14sp
+textColor=#5B6072
+gravity=center
+paddingLeft=10dp
+paddingRight=10dp
+paddingTop=20dp
+paddingBottom=12dp</ppt>
+<event></event>
+</View>
+<View id="13" did="6" type="TextView">
+<ppt>width=-1
+height=-2
+text=https://chatgpt.com
+textSize=12sp
+textColor=#8A8FA0
+gravity=center
+paddingBottom=16dp</ppt>
+<event></event>
+</View>
+<View id="14" did="6" type="LinearLayout">
+<ppt>width=-1
+height=62dp
+orientation=horizontal
+gravity=center
+background=#FFFFFF</ppt>
+<event></event>
+</View>
+<View id="15" did="14" type="TextView">
+<ppt>width=0dp
+height=-2
+layout_weight=1
+text=2.8k 收藏
+gravity=center
+textSize=15sp
+textStyle=bold
+textColor=#303449</ppt>
+<event></event>
+</View>
+<View id="16" did="14" type="TextView">
+<ppt>width=0dp
+height=-2
+layout_weight=1
+text=128k 浏览
+gravity=center
+textSize=15sp
+textStyle=bold
+textColor=#303449</ppt>
+<event></event>
+</View>
+<View id="17" did="6" type="TextView">
+<ppt>width=-1
+height=-2
+text=相关标签
+textSize=14sp
+textStyle=bold
+textColor=#303449
+paddingTop=18dp
+paddingBottom=9dp</ppt>
+<event></event>
+</View>
+<View id="18" did="6" type="TextView">
+<ppt>width=-1
+height=38dp
+text=# 对话       # 写作       # OpenAI
+textSize=12sp
+textColor=#63697A
+gravity=center_vertical
+background=#FFFFFF
+paddingLeft=12dp</ppt>
+<event></event>
+</View>
+<View id="19" did="6" type="TextView">
+<ppt>width=-1
+height=-2
+text=相关推荐
+textSize=14sp
+textStyle=bold
+textColor=#303449
+paddingTop=20dp
+paddingBottom=10dp</ppt>
+<event></event>
+</View>
+<View id="20" did="6" type="CardView">
+<ppt>width=-1
+height=66dp
+app_CardcornerRadius=16dp
+cardBackgroundColor=#FFFFFF
+layout_marginBottom=8dp</ppt>
+<event><eventItme type="clicki">fn md.tw("打开 Claude 详情")</eventItme></event>
+</View>
+<View id="21" did="20" type="TextView">
+<ppt>width=-1
+height=-1
+text=✦   Claude                             长文本 AI
+textSize=14sp
+textColor=#33384A
+gravity=center_vertical
+paddingLeft=14dp</ppt>
+<event><eventItme type="clicki">fn md.tw("打开 Claude 详情")</eventItme></event>
+</View>
+<View id="22" did="1" type="LinearLayout">
+<ppt>width=-1
+height=76dp
+orientation=horizontal
+gravity=center_vertical
+background=#FFFFFF
+paddingLeft=16dp
+paddingRight=16dp</ppt>
+<event></event>
+</View>
+<View id="23" did="22" type="Button">
+<ppt>width=0dp
+height=50dp
+layout_weight=1
+text=🚀  立即访问
+textSize=15sp
+textStyle=bold
+textColor=#FFFFFF
+background=#4F46E5</ppt>
+<event><eventItme type="clicki">fn md.tw("请在浏览器打开 https://chatgpt.com")</eventItme></event>
+</View>
+<View id="24" did="22" type="Button">
+<ppt>width=56dp
+height=50dp
+text=☆
+textSize=22sp
+textColor=#F59E0B
+background=#FFF7E6
+layout_marginLeft=10dp</ppt>
+<event><eventItme type="clicki">fn md.tw("已加入收藏")</eventItme></event>
+</View>
+<UIEventset></UIEventset>

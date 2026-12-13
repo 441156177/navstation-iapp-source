@@ -1,0 +1,227 @@
+<View id="1" did="0" type="LinearLayout">
+<ppt>width=-1
+height=-1
+orientation=vertical
+background=#F5F6FA</ppt>
+<event></event>
+</View>
+<View id="2" did="1" type="TextView">
+<ppt>width=-1
+height=62dp
+text=分享好站点
+textSize=20sp
+textStyle=bold
+textColor=#FFFFFF
+gravity=center_vertical
+paddingLeft=20dp
+background=#4F46E5</ppt>
+<event></event>
+</View>
+<View id="3" did="1" type="ScrollView">
+<ppt>width=-1
+height=0
+layout_weight=1</ppt>
+<event></event>
+</View>
+<View id="4" did="3" type="LinearLayout">
+<ppt>width=-1
+height=-2
+orientation=vertical
+padding=18dp</ppt>
+<event></event>
+</View>
+<View id="5" did="4" type="TextView">
+<ppt>width=-1
+height=-2
+text=让更多人发现实用网站
+textSize=13sp
+textColor=#858A9B
+paddingBottom=14dp</ppt>
+<event></event>
+</View>
+<View id="6" did="4" type="CardView">
+<ppt>width=-1
+height=-2
+app_CardcornerRadius=22dp
+cardBackgroundColor=#FFFFFF</ppt>
+<event></event>
+</View>
+<View id="7" did="6" type="LinearLayout">
+<ppt>width=-1
+height=-2
+orientation=vertical
+padding=18dp</ppt>
+<event></event>
+</View>
+<View id="8" did="7" type="TextView">
+<ppt>width=-1
+height=-2
+text=站点名称 *
+textSize=13sp
+textStyle=bold
+textColor=#555B6E
+paddingBottom=7dp</ppt>
+<event></event>
+</View>
+<View id="9" did="7" type="EditText">
+<ppt>width=-1
+height=48dp
+hint=例如：Notion
+textSize=14sp
+singleLine=true
+background=#F6F7FB
+paddingLeft=13dp
+layout_marginBottom=15dp</ppt>
+<event></event>
+</View>
+<View id="10" did="7" type="TextView">
+<ppt>width=-1
+height=-2
+text=站点网址 *
+textSize=13sp
+textStyle=bold
+textColor=#555B6E
+paddingBottom=7dp</ppt>
+<event></event>
+</View>
+<View id="11" did="7" type="EditText">
+<ppt>width=-1
+height=48dp
+hint=https://example.com
+textSize=14sp
+singleLine=true
+inputType=textUri
+background=#F6F7FB
+paddingLeft=13dp
+layout_marginBottom=15dp</ppt>
+<event></event>
+</View>
+<View id="12" did="7" type="TextView">
+<ppt>width=-1
+height=-2
+text=所属分类 *
+textSize=13sp
+textStyle=bold
+textColor=#555B6E
+paddingBottom=7dp</ppt>
+<event></event>
+</View>
+<View id="13" did="7" type="Spinner">
+<ppt>width=-1
+height=48dp
+background=#F6F7FB
+paddingLeft=12dp
+layout_marginBottom=15dp</ppt>
+<event></event>
+</View>
+<View id="14" did="7" type="TextView">
+<ppt>width=-1
+height=-2
+text=一句话简介
+textSize=13sp
+textStyle=bold
+textColor=#555B6E
+paddingBottom=7dp</ppt>
+<event></event>
+</View>
+<View id="15" did="7" type="EditText">
+<ppt>width=-1
+height=90dp
+hint=简单介绍这个网站有什么特色…
+textSize=14sp
+gravity=top
+background=#F6F7FB
+padding=12dp
+layout_marginBottom=15dp</ppt>
+<event></event>
+</View>
+<View id="16" did="7" type="TextView">
+<ppt>width=-1
+height=-2
+text=标签（选填）
+textSize=13sp
+textStyle=bold
+textColor=#555B6E
+paddingBottom=7dp</ppt>
+<event></event>
+</View>
+<View id="17" did="7" type="EditText">
+<ppt>width=-1
+height=48dp
+hint=开源，效率，协作
+textSize=14sp
+singleLine=true
+background=#F6F7FB
+paddingLeft=13dp
+layout_marginBottom=18dp</ppt>
+<event></event>
+</View>
+<View id="18" did="7" type="Button">
+<ppt>width=-1
+height=50dp
+text=提交收录
+textSize=15sp
+textStyle=bold
+textColor=#FFFFFF
+background=#4F46E5</ppt>
+<event><eventItme type="clicki">fn md.tw("请先填写站点名称与网址")</eventItme></event>
+</View>
+<View id="19" did="1" type="LinearLayout">
+<ppt>width=-1
+height=62dp
+orientation=horizontal
+gravity=center_vertical
+background=#FFFFFF</ppt>
+<event></event>
+</View>
+<View id="20" did="19" type="TextView">
+<ppt>width=0dp
+height=-1
+layout_weight=1
+text=⌂ 首页
+gravity=center
+textSize=11sp
+textColor=#8B90A0</ppt>
+<event><eventItme type="clicki">uigo("main.iyu")</eventItme></event>
+</View>
+<View id="21" did="19" type="TextView">
+<ppt>width=0dp
+height=-1
+layout_weight=1
+text=▦ 分类
+gravity=center
+textSize=11sp
+textColor=#8B90A0</ppt>
+<event><eventItme type="clicki">uigo("category.iyu")</eventItme></event>
+</View>
+<View id="22" did="19" type="TextView">
+<ppt>width=0dp
+height=-1
+layout_weight=1
+text=＋ 发布
+gravity=center
+textSize=11sp
+textColor=#4F46E5</ppt>
+<event><eventItme type="clicki">uigo("publish.iyu")</eventItme></event>
+</View>
+<View id="23" did="19" type="TextView">
+<ppt>width=0dp
+height=-1
+layout_weight=1
+text=◉ 动态
+gravity=center
+textSize=11sp
+textColor=#8B90A0</ppt>
+<event><eventItme type="clicki">uigo("feed.iyu")</eventItme></event>
+</View>
+<View id="24" did="19" type="TextView">
+<ppt>width=0dp
+height=-1
+layout_weight=1
+text=♙ 我的
+gravity=center
+textSize=11sp
+textColor=#8B90A0</ppt>
+<event><eventItme type="clicki">uigo("mine.iyu")</eventItme></event>
+</View>
+<UIEventset></UIEventset>

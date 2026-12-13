@@ -1,0 +1,121 @@
+<View id="1" did="0" type="LinearLayout">
+<ppt>width=-1
+height=-1
+orientation=vertical
+gravity=center
+background=#F5F6FA
+padding=22dp</ppt>
+<event></event>
+</View>
+<View id="2" did="1" type="TextView">
+<ppt>width=74dp
+height=74dp
+text=🧭
+gravity=center
+textSize=38sp
+textColor=#FFFFFF
+background=#4F46E5</ppt>
+<event></event>
+</View>
+<View id="3" did="1" type="TextView">
+<ppt>width=-1
+height=-2
+text=欢迎回来
+textSize=22sp
+textStyle=bold
+textColor=#202337
+gravity=center
+paddingTop=14dp</ppt>
+<event></event>
+</View>
+<View id="4" did="1" type="TextView">
+<ppt>width=-1
+height=-2
+text=登录后收藏好站点，与多设备同步
+textSize=13sp
+textColor=#858A9B
+gravity=center
+paddingTop=6dp
+paddingBottom=22dp</ppt>
+<event></event>
+</View>
+<View id="5" did="1" type="CardView">
+<ppt>width=-1
+height=-2
+app_CardcornerRadius=22dp
+cardBackgroundColor=#FFFFFF</ppt>
+<event></event>
+</View>
+<View id="6" did="5" type="LinearLayout">
+<ppt>width=-1
+height=-2
+orientation=vertical
+padding=20dp</ppt>
+<event></event>
+</View>
+<View id="7" did="6" type="TextView">
+<ppt>width=-1
+height=42dp
+text=登录                         注册
+textSize=14sp
+textStyle=bold
+textColor=#4F46E5
+gravity=center
+background=#EEF2FF
+layout_marginBottom=17dp</ppt>
+<event></event>
+</View>
+<View id="8" did="6" type="EditText">
+<ppt>width=-1
+height=50dp
+hint=昵称（2-16 个字符）
+textSize=14sp
+singleLine=true
+background=#F6F7FB
+paddingLeft=14dp
+layout_marginBottom=12dp</ppt>
+<event></event>
+</View>
+<View id="9" did="6" type="EditText">
+<ppt>width=-1
+height=50dp
+hint=密码（至少 6 位）
+textSize=14sp
+singleLine=true
+inputType=textPassword
+background=#F6F7FB
+paddingLeft=14dp
+layout_marginBottom=18dp</ppt>
+<event></event>
+</View>
+<View id="10" did="6" type="Button">
+<ppt>width=-1
+height=50dp
+text=登 录
+textSize=15sp
+textStyle=bold
+textColor=#FFFFFF
+background=#4F46E5</ppt>
+<event><eventItme type="clicki">fn md.tw("账号登录功能待连接本地或云端服务")</eventItme></event>
+</View>
+<View id="11" did="6" type="TextView">
+<ppt>width=-1
+height=-2
+text=本地模式 · 数据保存在本机
+textSize=11sp
+textColor=#9A9EAC
+gravity=center
+paddingTop=14dp</ppt>
+<event></event>
+</View>
+<View id="12" did="1" type="TextView">
+<ppt>width=-1
+height=48dp
+text=‹  返回个人中心
+textSize=14sp
+textColor=#626779
+gravity=center
+layout_marginTop=18dp</ppt>
+<event><eventItme type="clicki">uigo("mine.iyu")</eventItme></event>
+</View>
+<UIEventset></UIEventset>
