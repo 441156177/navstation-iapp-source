@@ -63,11 +63,18 @@ textSize=13sp
 textColor=#FFFFFF
 background=#4F46E5
 layout_marginLeft=8dp</ppt>
-<event><eventItme type="clicki">gvs(st_vW,6,qv)
-ug(qv,"text",sss.query)
-strim(sss.query,sss.query)
-us(3,"text","搜索结果")
-fn navdata.loadSites(8,"search")</eventItme></event>
+<event><eventItme type="clicki">fn navdata.searchSites()</eventItme></event>
+</View>
+<View id="15" did="1" type="TextView">
+<ppt>width=-1
+height=-2
+text=没有找到相关站点，试试其他关键词
+textSize=13sp
+textColor=#858A9B
+gravity=center
+padding=18dp
+visibility=gone</ppt>
+<event></event>
 </View>
 <View id="8" did="1" type="ListView">
 <ppt>width=-1
@@ -140,10 +147,24 @@ textColor=#8B90A0</ppt>
 </View>
 <UIEventset><eventItme type="loading">s mode=sss.siteMode
 f(mode==null||mode==""){s mode="all"}
-fn navdata.loadSites(8,mode)
-sss.siteMode=""
-f(sss.category!=null&amp;&amp;sss.category!=""&amp;&amp;mode=="all")
+f(mode=="category")
 {
-  us(3,"text","分类站点")
-  fn navdata.loadSites(8,"category")
-}</eventItme></UIEventset>
+  s title="分类站点"
+  f(sss.category=="ai"){s title="AI 工具"}
+  else f(sss.category=="design"){s title="设计素材"}
+  else f(sss.category=="dev"){s title="开发工具"}
+  else f(sss.category=="media"){s title="影视娱乐"}
+  else f(sss.category=="study"){s title="学习教育"}
+  else f(sss.category=="office"){s title="效率办公"}
+  else f(sss.category=="news"){s title="社区资讯"}
+  else f(sss.category=="life"){s title="生活服务"}
+  us(3,"text",title)
+}
+else f(mode=="fav"){us(3,"text","我的收藏")}
+else f(mode=="liked"){us(3,"text","我点过赞")}
+else f(mode=="mine"){us(3,"text","我的发布")}
+else{us(3,"text","全部站点")}
+f(mode=="search"){us(6,"text",sss.query)}
+else{us(6,"text","")}
+fn navdata.loadSites(8,mode)
+</eventItme></UIEventset>

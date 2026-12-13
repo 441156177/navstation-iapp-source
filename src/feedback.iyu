@@ -79,13 +79,34 @@ textColor=#555B6E
 paddingBottom=10dp</ppt>
 <event></event>
 </View>
-<View id="11" did="9" type="Spinner">
+<View id="11" did="9" type="TextView">
 <ppt>width=-1
 height=46dp
+text=功能建议  ▾
+textSize=13sp
+textColor=#454A5C
+gravity=center_vertical
 background=#F6F7FB
 paddingLeft=12dp
 layout_marginBottom=16dp</ppt>
-<event></event>
+<event><eventItme type="clicki">f(sss.feedbackType==null||sss.feedbackType=="功能建议")
+{
+  sss.feedbackType="问题反馈"
+}
+else f(sss.feedbackType=="问题反馈")
+{
+  sss.feedbackType="内容纠错"
+}
+else f(sss.feedbackType=="内容纠错")
+{
+  sss.feedbackType="其他"
+}
+else
+{
+  sss.feedbackType="功能建议"
+}
+ss(sss.feedbackType+"  ▾",typeText)
+us(11,"text",typeText)</eventItme></event>
 </View>
 <View id="12" did="9" type="TextView">
 <ppt>width=-1
@@ -149,4 +170,5 @@ gravity=center
 paddingTop=20dp</ppt>
 <event></event>
 </View>
-<UIEventset></UIEventset>
+<UIEventset><eventItme type="loading">sss.feedbackType="功能建议"
+us(11,"text","功能建议  ▾")</eventItme></UIEventset>

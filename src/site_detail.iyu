@@ -200,8 +200,7 @@ textSize=15sp
 textStyle=bold
 textColor=#FFFFFF
 background=#4F46E5</ppt>
-<event><eventItme type="clicki">fn navdata.openSite(sss.siteUrl)
-sss.siteViews=sss.siteViews+1</eventItme></event>
+<event><eventItme type="clicki">fn navdata.openCurrentSite()</eventItme></event>
 </View>
 <View id="22" did="20" type="Button">
 <ppt>width=56dp
@@ -211,7 +210,8 @@ textSize=22sp
 textColor=#F43F5E
 background=#FFF1F2
 layout_marginLeft=10dp</ppt>
-<event><eventItme type="clicki">fn navdata.toggleLike(sss.siteId)</eventItme></event>
+<event><eventItme type="clicki">fn navdata.toggleLike(sss.siteId)
+fn navdata.renderDetail()</eventItme></event>
 </View>
 <View id="23" did="20" type="Button">
 <ppt>width=56dp
@@ -221,6 +221,7 @@ textSize=22sp
 textColor=#F59E0B
 background=#FFF7E6
 layout_marginLeft=8dp</ppt>
-<event><eventItme type="clicki">fn navdata.toggleFavorite(sss.siteId)</eventItme></event>
+<event><eventItme type="clicki">fn navdata.toggleFavorite(sss.siteId)
+fn navdata.renderDetail()</eventItme></event>
 </View>
 <UIEventset><eventItme type="loading">fn navdata.renderDetail()</eventItme></UIEventset>

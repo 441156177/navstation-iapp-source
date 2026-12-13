@@ -2,7 +2,7 @@
 <ppt>width=-1
 height=-1
 orientation=vertical
-background=#F5F6FA</ppt>
+background=#F4F5F9</ppt>
 <event></event>
 </View>
 <View id="2" did="1" type="ScrollView">
@@ -16,18 +16,22 @@ fillViewport=true</ppt>
 <ppt>width=-1
 height=-2
 orientation=vertical
-padding=18dp</ppt>
+paddingLeft=16dp
+paddingRight=16dp
+paddingTop=14dp
+paddingBottom=18dp</ppt>
 <event></event>
 </View>
 <View id="4" did="3" type="TextView">
 <ppt>width=-1
 height=-2
 text=🧭  导航站
-textSize=23sp
+textSize=25sp
 textStyle=bold
 textColor=#FFFFFF
 background=#4F46E5
-padding=16dp</ppt>
+paddingLeft=18dp
+paddingTop=18dp</ppt>
 <event></event>
 </View>
 <View id="5" did="3" type="TextView">
@@ -37,174 +41,290 @@ text=发现值得收藏的好网站
 textSize=13sp
 textColor=#E0E7FF
 background=#4F46E5
-paddingLeft=16dp
-paddingRight=16dp
-paddingBottom=16dp</ppt>
+paddingLeft=18dp
+paddingRight=18dp
+paddingTop=5dp
+paddingBottom=18dp</ppt>
 <event></event>
 </View>
-<View id="6" did="3" type="EditText">
+<View id="6" did="3" type="LinearLayout">
 <ppt>width=-1
-height=50dp
-hint=搜索站点、标签、简介…
+height=54dp
+orientation=horizontal
+gravity=center_vertical
+background=#FFFFFF
+layout_marginTop=14dp
+paddingLeft=12dp
+paddingRight=8dp</ppt>
+<event></event>
+</View>
+<View id="7" did="6" type="EditText">
+<ppt>width=0dp
+height=48dp
+layout_weight=1
+hint=搜索站点、标签或简介
 textSize=14sp
 singleLine=true
 background=#FFFFFF
-paddingLeft=16dp
-paddingRight=16dp
-layout_marginTop=15dp</ppt>
-<event><eventItme type="clicki">uigo("sites.iyu")</eventItme></event>
+paddingLeft=8dp</ppt>
+<event></event>
 </View>
-<View id="7" did="3" type="TextView">
+<View id="8" did="6" type="Button">
+<ppt>width=76dp
+height=40dp
+text=搜索
+textSize=13sp
+textStyle=bold
+textColor=#FFFFFF
+background=#4F46E5</ppt>
+<event><eventItme type="clicki">fn navdata.homeSearch()</eventItme></event>
+</View>
+<View id="9" did="3" type="LinearLayout">
 <ppt>width=-1
 height=-2
-text=✨  为你精选
-textSize=17sp
-textStyle=bold
-textColor=#171A26
-paddingTop=23dp
+orientation=horizontal
+gravity=center_vertical
+paddingTop=20dp
 paddingBottom=10dp</ppt>
 <event></event>
 </View>
-<View id="8" did="3" type="CardView">
+<View id="10" did="9" type="TextView">
+<ppt>width=0dp
+height=-2
+layout_weight=1
+text=🔥  今日热门
+textSize=16sp
+textStyle=bold
+textColor=#202337</ppt>
+<event></event>
+</View>
+<View id="11" did="9" type="TextView">
+<ppt>width=-2
+height=-2
+text=查看全部  ›
+textSize=12sp
+textColor=#6366F1</ppt>
+<event><eventItme type="clicki">sss.siteMode="all"
+uigo("sites.iyu")</eventItme></event>
+</View>
+<View id="12" did="3" type="CardView">
 <ppt>width=-1
 height=-2
 app_CardcornerRadius=20dp
 cardBackgroundColor=#FFFFFF
 layout_marginBottom=10dp</ppt>
-<event></event>
+<event><eventItme type="clicki">sss.siteId="s1"
+uigo("site_detail.iyu")</eventItme></event>
 </View>
-<View id="9" did="8" type="LinearLayout">
+<View id="13" did="12" type="LinearLayout">
 <ppt>width=-1
 height=-2
 orientation=vertical
 padding=16dp</ppt>
 <event></event>
 </View>
-<View id="10" did="9" type="TextView">
+<View id="14" did="13" type="TextView">
 <ppt>width=-1
 height=-2
-text=🔥  今日热门
-textSize=13sp
-textColor=#6366F1
-textStyle=bold</ppt>
+text=精选推荐  ·  NO.1
+textSize=12sp
+textStyle=bold
+textColor=#6366F1</ppt>
 <event></event>
 </View>
-<View id="11" did="9" type="TextView">
+<View id="15" did="13" type="TextView">
 <ppt>width=-1
 height=-2
 text=ChatGPT
-textSize=19sp
-textColor=#171A26
+textSize=20sp
 textStyle=bold
-paddingTop=9dp</ppt>
+textColor=#202337
+paddingTop=7dp</ppt>
 <event><eventItme type="clicki">sss.siteId="s1"
 uigo("site_detail.iyu")</eventItme></event>
 </View>
-<View id="12" did="9" type="TextView">
+<View id="16" did="13" type="TextView">
 <ppt>width=-1
 height=-2
-text=全能 AI 助手 · 写作、编程、答疑
+text=OpenAI 出品的全能 AI 助手，写作、编程、答疑样样在行
 textSize=13sp
-textColor=#7B8191
-paddingTop=5dp
-paddingBottom=8dp</ppt>
+textColor=#73798B
+paddingTop=5dp</ppt>
 <event></event>
 </View>
-<View id="13" did="9" type="TextView">
+<View id="17" did="3" type="TextView">
 <ppt>width=-1
 height=-2
-text=✨  2.8k 人收藏                                         查看详情  ›
-textSize=12sp
-textColor=#8B5CF6
-paddingTop=5dp</ppt>
-<event><eventItme type="clicki">sss.siteId="s1"
-uigo("site_detail.iyu")</eventItme></event>
-</View>
-<View id="14" did="3" type="TextView">
-<ppt>width=-1
-height=-2
-text=快捷分类
-textSize=17sp
+text=按分类发现
+textSize=16sp
 textStyle=bold
-textColor=#171A26
+textColor=#202337
 paddingTop=17dp
 paddingBottom=10dp</ppt>
 <event></event>
 </View>
-<View id="15" did="3" type="LinearLayout">
+<View id="18" did="3" type="LinearLayout">
 <ppt>width=-1
-height=-2
+height=76dp
 orientation=horizontal
 gravity=center_vertical</ppt>
 <event></event>
 </View>
-<View id="16" did="15" type="TextView">
+<View id="19" did="18" type="TextView">
 <ppt>width=0dp
-height=74dp
+height=68dp
 layout_weight=1
-text=🤖 AI 工具
+text=🤖 AI
 gravity=center
-textSize=13sp
-textColor=#42465A
+textSize=12sp
 background=#FFFFFF</ppt>
 <event><eventItme type="clicki">sss.category="ai"
+sss.siteMode="category"
 uigo("sites.iyu")</eventItme></event>
 </View>
-<View id="17" did="15" type="TextView">
+<View id="20" did="18" type="TextView">
 <ppt>width=0dp
-height=74dp
+height=68dp
 layout_weight=1
 text=🎨 设计
 gravity=center
-textSize=13sp
-textColor=#42465A
+textSize=12sp
 background=#FFFFFF
-layout_marginLeft=7dp</ppt>
+layout_marginLeft=8dp</ppt>
 <event><eventItme type="clicki">sss.category="design"
+sss.siteMode="category"
 uigo("sites.iyu")</eventItme></event>
 </View>
-<View id="18" did="15" type="TextView">
+<View id="21" did="18" type="TextView">
 <ppt>width=0dp
-height=74dp
+height=68dp
 layout_weight=1
 text=💻 开发
 gravity=center
-textSize=13sp
-textColor=#42465A
+textSize=12sp
 background=#FFFFFF
-layout_marginLeft=7dp</ppt>
+layout_marginLeft=8dp</ppt>
 <event><eventItme type="clicki">sss.category="dev"
+sss.siteMode="category"
 uigo("sites.iyu")</eventItme></event>
 </View>
-<View id="19" did="3" type="TextView">
+<View id="22" did="18" type="TextView">
+<ppt>width=0dp
+height=68dp
+layout_weight=1
+text=🎬 影视
+gravity=center
+textSize=12sp
+background=#FFFFFF
+layout_marginLeft=8dp</ppt>
+<event><eventItme type="clicki">sss.category="media"
+sss.siteMode="category"
+uigo("sites.iyu")</eventItme></event>
+</View>
+<View id="23" did="3" type="LinearLayout">
+<ppt>width=-1
+height=70dp
+orientation=horizontal
+gravity=center_vertical</ppt>
+<event></event>
+</View>
+<View id="24" did="23" type="TextView">
+<ppt>width=0dp
+height=62dp
+layout_weight=1
+text=📚 学习
+gravity=center
+textSize=12sp
+background=#FFFFFF</ppt>
+<event><eventItme type="clicki">sss.category="study"
+sss.siteMode="category"
+uigo("sites.iyu")</eventItme></event>
+</View>
+<View id="25" did="23" type="TextView">
+<ppt>width=0dp
+height=62dp
+layout_weight=1
+text=⚡ 办公
+gravity=center
+textSize=12sp
+background=#FFFFFF
+layout_marginLeft=8dp</ppt>
+<event><eventItme type="clicki">sss.category="office"
+sss.siteMode="category"
+uigo("sites.iyu")</eventItme></event>
+</View>
+<View id="26" did="23" type="TextView">
+<ppt>width=0dp
+height=62dp
+layout_weight=1
+text=💬 社区
+gravity=center
+textSize=12sp
+background=#FFFFFF
+layout_marginLeft=8dp</ppt>
+<event><eventItme type="clicki">sss.category="news"
+sss.siteMode="category"
+uigo("sites.iyu")</eventItme></event>
+</View>
+<View id="27" did="23" type="TextView">
+<ppt>width=0dp
+height=62dp
+layout_weight=1
+text=🛍️ 生活
+gravity=center
+textSize=12sp
+background=#FFFFFF
+layout_marginLeft=8dp</ppt>
+<event><eventItme type="clicki">sss.category="life"
+sss.siteMode="category"
+uigo("sites.iyu")</eventItme></event>
+</View>
+<View id="28" did="3" type="LinearLayout">
 <ppt>width=-1
 height=-2
-text=最近收录                         全部站点  ›
-textSize=17sp
-textStyle=bold
-textColor=#171A26
-paddingTop=22dp
-paddingBottom=10dp</ppt>
-<event><eventItme type="clicki">uigo("sites.iyu")</eventItme></event>
+orientation=horizontal
+gravity=center_vertical
+paddingTop=13dp
+paddingBottom=8dp</ppt>
+<event></event>
 </View>
-<View id="20" did="3" type="CardView">
+<View id="29" did="28" type="TextView">
+<ppt>width=0dp
+height=-2
+layout_weight=1
+text=最新收录
+textSize=16sp
+textStyle=bold
+textColor=#202337</ppt>
+<event></event>
+</View>
+<View id="30" did="28" type="TextView">
+<ppt>width=-2
+height=-2
+text=全部站点  ›
+textSize=12sp
+textColor=#6366F1</ppt>
+<event><eventItme type="clicki">sss.siteMode="all"
+uigo("sites.iyu")</eventItme></event>
+</View>
+<View id="31" did="3" type="CardView">
 <ppt>width=-1
 height=-2
 app_CardcornerRadius=18dp
 cardBackgroundColor=#FFFFFF
-layout_marginBottom=9dp</ppt>
+layout_marginBottom=8dp</ppt>
 <event><eventItme type="clicki">sss.siteId="s15"
 uigo("site_detail.iyu")</eventItme></event>
 </View>
-<View id="21" did="20" type="LinearLayout">
+<View id="32" did="31" type="LinearLayout">
 <ppt>width=-1
-height=72dp
+height=70dp
 orientation=horizontal
 gravity=center_vertical
 padding=12dp</ppt>
 <event></event>
 </View>
-<View id="22" did="21" type="TextView">
+<View id="33" did="32" type="TextView">
 <ppt>width=46dp
 height=46dp
 text=G
@@ -215,46 +335,36 @@ textColor=#FFFFFF
 background=#4F46E5</ppt>
 <event></event>
 </View>
-<View id="23" did="21" type="TextView">
+<View id="34" did="32" type="TextView">
 <ppt>width=0dp
 height=-2
 layout_weight=1
-text=GitHub · 全球开源代码托管平台
-textSize=13sp
+text=GitHub
+textSize=14sp
+textStyle=bold
 textColor=#303449
 paddingLeft=12dp</ppt>
 <event><eventItme type="clicki">sss.siteId="s15"
 uigo("site_detail.iyu")</eventItme></event>
 </View>
-<View id="24" did="21" type="TextView">
-<ppt>width=34dp
-height=34dp
-text=☆
-gravity=center
-textSize=21sp
-textColor=#F59E0B
-background=#FFF7E6</ppt>
-<event><eventItme type="clicki">sss.siteId="s15"
-fn navdata.toggleFavorite(sss.siteId)</eventItme></event>
-</View>
-<View id="25" did="3" type="CardView">
+<View id="35" did="3" type="CardView">
 <ppt>width=-1
 height=-2
 app_CardcornerRadius=18dp
 cardBackgroundColor=#FFFFFF
-layout_marginBottom=9dp</ppt>
+layout_marginBottom=8dp</ppt>
 <event><eventItme type="clicki">sss.siteId="s35"
 uigo("site_detail.iyu")</eventItme></event>
 </View>
-<View id="26" did="25" type="LinearLayout">
+<View id="36" did="35" type="LinearLayout">
 <ppt>width=-1
-height=72dp
+height=70dp
 orientation=horizontal
 gravity=center_vertical
 padding=12dp</ppt>
 <event></event>
 </View>
-<View id="27" did="26" type="TextView">
+<View id="37" did="36" type="TextView">
 <ppt>width=46dp
 height=46dp
 text=N
@@ -265,37 +375,27 @@ textColor=#FFFFFF
 background=#0EA5E9</ppt>
 <event></event>
 </View>
-<View id="28" did="26" type="TextView">
+<View id="38" did="36" type="TextView">
 <ppt>width=0dp
 height=-2
 layout_weight=1
-text=Notion · 笔记与项目管理
-textSize=13sp
+text=Notion
+textSize=14sp
+textStyle=bold
 textColor=#303449
 paddingLeft=12dp</ppt>
 <event><eventItme type="clicki">sss.siteId="s35"
 uigo("site_detail.iyu")</eventItme></event>
 </View>
-<View id="29" did="26" type="TextView">
-<ppt>width=34dp
-height=34dp
-text=☆
-gravity=center
-textSize=21sp
-textColor=#F59E0B
-background=#FFF7E6</ppt>
-<event><eventItme type="clicki">sss.siteId="s35"
-fn navdata.toggleFavorite(sss.siteId)</eventItme></event>
-</View>
-<View id="30" did="1" type="LinearLayout">
+<View id="39" did="1" type="LinearLayout">
 <ppt>width=-1
-height=62dp
+height=60dp
 orientation=horizontal
 gravity=center_vertical
 background=#FFFFFF</ppt>
 <event></event>
 </View>
-<View id="31" did="30" type="TextView">
+<View id="40" did="39" type="TextView">
 <ppt>width=0dp
 height=-1
 layout_weight=1
@@ -305,7 +405,7 @@ textSize=11sp
 textColor=#4F46E5</ppt>
 <event><eventItme type="clicki">uigo("main.iyu")</eventItme></event>
 </View>
-<View id="32" did="30" type="TextView">
+<View id="41" did="39" type="TextView">
 <ppt>width=0dp
 height=-1
 layout_weight=1
@@ -315,7 +415,7 @@ textSize=11sp
 textColor=#8B90A0</ppt>
 <event><eventItme type="clicki">uigo("category.iyu")</eventItme></event>
 </View>
-<View id="33" did="30" type="TextView">
+<View id="42" did="39" type="TextView">
 <ppt>width=0dp
 height=-1
 layout_weight=1
@@ -325,7 +425,7 @@ textSize=11sp
 textColor=#8B90A0</ppt>
 <event><eventItme type="clicki">uigo("publish.iyu")</eventItme></event>
 </View>
-<View id="34" did="30" type="TextView">
+<View id="43" did="39" type="TextView">
 <ppt>width=0dp
 height=-1
 layout_weight=1
@@ -335,7 +435,7 @@ textSize=11sp
 textColor=#8B90A0</ppt>
 <event><eventItme type="clicki">uigo("feed_live.iyu")</eventItme></event>
 </View>
-<View id="35" did="30" type="TextView">
+<View id="44" did="39" type="TextView">
 <ppt>width=0dp
 height=-1
 layout_weight=1

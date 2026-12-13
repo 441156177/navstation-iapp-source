@@ -59,8 +59,8 @@ textColor=#8B90A0
 paddingTop=4dp
 singleLine=true
 ellipsize=end</ppt>
-<event><eventItme type="clicki">gvs(st_vW,6,sss.siteId)
-gvs(st_vW,7,sss.siteUrl)
+<event><eventItme type="clicki">ulag(st_vW,10,sss.siteId)
+ulag(st_vW,11,sss.siteUrl)
 uigo("site_detail.iyu")</eventItme></event>
 </View>
 <View id="7" did="4" type="TextView">

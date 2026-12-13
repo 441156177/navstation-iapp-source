@@ -267,4 +267,14 @@ textSize=11sp
 textColor=#8B90A0</ppt>
 <event><eventItme type="clicki">uigo("mine.iyu")</eventItme></event>
 </View>
-<UIEventset></UIEventset>
+<UIEventset><eventItme type="loading">f(sss.publishCat==null||sss.publishCat==""){sss.publishCat="ai"}
+s categoryLabel="🤖 AI 工具"
+f(sss.publishCat=="design"){s categoryLabel="🎨 设计素材"}
+else f(sss.publishCat=="dev"){s categoryLabel="💻 开发工具"}
+else f(sss.publishCat=="media"){s categoryLabel="🎬 影视娱乐"}
+else f(sss.publishCat=="study"){s categoryLabel="📚 学习教育"}
+else f(sss.publishCat=="office"){s categoryLabel="⚡ 效率办公"}
+else f(sss.publishCat=="news"){s categoryLabel="💬 社区资讯"}
+else f(sss.publishCat=="life"){s categoryLabel="🛍️ 生活服务"}
+ss(categoryLabel+"  · 点击选择",categoryLabel)
+us(13,"text",categoryLabel)</eventItme></UIEventset>

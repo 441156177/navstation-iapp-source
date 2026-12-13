@@ -2,7 +2,7 @@
 <ppt>width=-1
 height=-1
 orientation=vertical
-background=#F5F6FA</ppt>
+background=#F4F5F9</ppt>
 <event></event>
 </View>
 <View id="2" did="1" type="LinearLayout">
@@ -11,14 +11,14 @@ height=58dp
 orientation=horizontal
 gravity=center_vertical
 background=#FFFFFF
-paddingLeft=16dp</ppt>
+paddingLeft=14dp</ppt>
 <event></event>
 </View>
 <View id="3" did="2" type="TextView">
 <ppt>width=44dp
 height=-1
 text=‹
-textSize=32sp
+textSize=30sp
 textColor=#393D50
 gravity=center</ppt>
 <event><eventItme type="clicki">uigo("mine.iyu")</eventItme></event>
@@ -27,7 +27,7 @@ gravity=center</ppt>
 <ppt>width=-1
 height=-2
 text=设置
-textSize=18sp
+textSize=19sp
 textStyle=bold
 textColor=#202337
 paddingLeft=6dp</ppt>
@@ -49,7 +49,7 @@ padding=16dp</ppt>
 <View id="7" did="6" type="TextView">
 <ppt>width=-1
 height=-2
-text=个性化
+text=外观
 textSize=12sp
 textStyle=bold
 textColor=#858A9B
@@ -67,67 +67,45 @@ layout_marginBottom=18dp</ppt>
 </View>
 <View id="9" did="8" type="LinearLayout">
 <ppt>width=-1
-height=-2
-orientation=vertical
-padding=16dp</ppt>
+height=68dp
+orientation=horizontal
+gravity=center_vertical
+paddingLeft=16dp
+paddingRight=16dp</ppt>
 <event></event>
 </View>
 <View id="10" did="9" type="TextView">
-<ppt>width=-1
+<ppt>width=44dp
+height=44dp
+text=🎨
+textSize=21sp
+gravity=center
+background=#EEF2FF</ppt>
+<event></event>
+</View>
+<View id="11" did="9" type="TextView">
+<ppt>width=0dp
 height=-2
-text=主题配色
+layout_weight=1
+text=靛蓝主题
 textSize=14sp
 textStyle=bold
 textColor=#303449
-paddingBottom=13dp</ppt>
+paddingLeft=12dp</ppt>
 <event></event>
 </View>
-<View id="11" did="9" type="LinearLayout">
-<ppt>width=-1
-height=46dp
-orientation=horizontal
-gravity=center_vertical</ppt>
+<View id="12" did="9" type="TextView">
+<ppt>width=-2
+height=-2
+text=当前配色
+textSize=12sp
+textColor=#8B90A0</ppt>
 <event></event>
 </View>
-<View id="12" did="11" type="TextView">
-<ppt>width=38dp
-height=38dp
-text=✓
-gravity=center
-textSize=18sp
-textStyle=bold
-textColor=#FFFFFF
-background=#4F46E5</ppt>
-<event><eventItme type="clicki">fn md.tw("已选择靛蓝主题")</eventItme></event>
-</View>
-<View id="13" did="11" type="TextView">
-<ppt>width=38dp
-height=38dp
-text=
-background=#10B981
-layout_marginLeft=15dp</ppt>
-<event><eventItme type="clicki">fn md.tw("已选择翡翠主题")</eventItme></event>
-</View>
-<View id="14" did="11" type="TextView">
-<ppt>width=38dp
-height=38dp
-text=
-background=#F97316
-layout_marginLeft=15dp</ppt>
-<event><eventItme type="clicki">fn md.tw("已选择暖橙主题")</eventItme></event>
-</View>
-<View id="15" did="11" type="TextView">
-<ppt>width=38dp
-height=38dp
-text=
-background=#F43F5E
-layout_marginLeft=15dp</ppt>
-<event><eventItme type="clicki">fn md.tw("已选择玫瑰主题")</eventItme></event>
-</View>
-<View id="16" did="6" type="TextView">
+<View id="13" did="6" type="TextView">
 <ppt>width=-1
 height=-2
-text=数据与支持
+text=支持
 textSize=12sp
 textStyle=bold
 textColor=#858A9B
@@ -135,15 +113,15 @@ paddingLeft=4dp
 paddingBottom=8dp</ppt>
 <event></event>
 </View>
-<View id="17" did="6" type="CardView">
+<View id="14" did="6" type="CardView">
 <ppt>width=-1
 height=-2
 app_CardcornerRadius=18dp
 cardBackgroundColor=#FFFFFF
-layout_marginBottom=16dp</ppt>
+layout_marginBottom=18dp</ppt>
 <event></event>
 </View>
-<View id="18" did="17" type="LinearLayout">
+<View id="15" did="14" type="LinearLayout">
 <ppt>width=-1
 height=-2
 orientation=vertical
@@ -151,53 +129,79 @@ paddingLeft=16dp
 paddingRight=16dp</ppt>
 <event></event>
 </View>
-<View id="19" did="18" type="TextView">
+<View id="16" did="15" type="TextView">
 <ppt>width=-1
-height=54dp
-text=☁️     云端同步                                     ›
-textSize=14sp
-textColor=#303449
-gravity=center_vertical</ppt>
-<event><eventItme type="clicki">fn md.tw("云端服务配置")</eventItme></event>
-</View>
-<View id="20" did="18" type="TextView">
-<ppt>width=-1
-height=1dp
-background=#F0F1F5</ppt>
-<event></event>
-</View>
-<View id="21" did="18" type="TextView">
-<ppt>width=-1
-height=54dp
+height=56dp
 text=💌     意见反馈                                     ›
 textSize=14sp
 textColor=#303449
 gravity=center_vertical</ppt>
 <event><eventItme type="clicki">uigo("feedback.iyu")</eventItme></event>
 </View>
-<View id="22" did="18" type="TextView">
+<View id="17" did="15" type="TextView">
 <ppt>width=-1
 height=1dp
 background=#F0F1F5</ppt>
 <event></event>
 </View>
-<View id="23" did="18" type="TextView">
+<View id="18" did="15" type="TextView">
 <ppt>width=-1
-height=54dp
-text=ℹ️     关于导航站                                     v1.0
+height=56dp
+text=ℹ️     关于导航站                                     ›
 textSize=14sp
 textColor=#303449
 gravity=center_vertical</ppt>
-<event><eventItme type="clicki">fn md.tw("导航站 · 发现值得收藏的好网站")</eventItme></event>
+<event><eventItme type="clicki">fn md.tw("导航站 · 本地原生导航工具 · 54 个内置站点")</eventItme></event>
 </View>
-<View id="24" did="6" type="TextView">
+<View id="19" did="6" type="TextView">
 <ppt>width=-1
 height=-2
-text=导航站  ·  让每一次发现都有迹可循
-textSize=11sp
-textColor=#A1A5B2
-gravity=center
-paddingTop=24dp</ppt>
+text=数据与账号
+textSize=12sp
+textStyle=bold
+textColor=#858A9B
+paddingLeft=4dp
+paddingBottom=8dp</ppt>
+<event></event>
+</View>
+<View id="20" did="6" type="CardView">
+<ppt>width=-1
+height=-2
+app_CardcornerRadius=18dp
+cardBackgroundColor=#FFFFFF
+layout_marginBottom=16dp</ppt>
+<event></event>
+</View>
+<View id="21" did="20" type="LinearLayout">
+<ppt>width=-1
+height=-2
+orientation=vertical
+paddingLeft=16dp
+paddingRight=16dp</ppt>
+<event></event>
+</View>
+<View id="22" did="21" type="TextView">
+<ppt>width=-1
+height=56dp
+text=☁️     本地模式 · 数据仅保存在本机
+textSize=13sp
+textColor=#555B6E
+gravity=center_vertical</ppt>
+<event><eventItme type="clicki">fn md.tw("此版本使用本地存储，跨设备同步未启用")</eventItme></event>
+</View>
+<View id="23" did="21" type="TextView">
+<ppt>width=-1
+height=1dp
+background=#F0F1F5</ppt>
+<event></event>
+</View>
+<View id="24" did="21" type="TextView">
+<ppt>width=-1
+height=54dp
+text=当前账号
+textSize=13sp
+textColor=#555B6E
+gravity=center_vertical</ppt>
 <event></event>
 </View>
 <View id="25" did="6" type="TextView">
@@ -209,6 +213,34 @@ textColor=#E11D48
 gravity=center
 background=#FFFFFF
 layout_marginTop=15dp</ppt>
-<event><eventItme type="clicki">fn navdata.logout()</eventItme></event>
+<event><eventItme type="clicki">f(sss.userKey==null)
+{
+  uigo("auth_live.iyu")
+}
+else
+{
+  fn navdata.logout()
+}</eventItme></event>
 </View>
-<UIEventset></UIEventset>
+<View id="26" did="6" type="TextView">
+<ppt>width=-1
+height=-2
+text=导航站  ·  让每一次发现都有迹可循
+textSize=11sp
+textColor=#A1A5B2
+gravity=center
+paddingTop=24dp</ppt>
+<event></event>
+</View>
+<UIEventset><eventItme type="loading">fn navdata.loadSession()
+f(sss.userKey==null)
+{
+  us(24,"text","未登录 · 本地浏览")
+  us(25,"text","登录 / 注册")
+}
+else
+{
+  ss("当前账号  ·  "+sss.user,accountText)
+  us(24,"text",accountText)
+  us(25,"text","退出本地账号")
+}</eventItme></UIEventset>
