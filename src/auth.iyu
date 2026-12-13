@@ -31,7 +31,7 @@ paddingTop=14dp</ppt>
 <View id="4" did="1" type="TextView">
 <ppt>width=-1
 height=-2
-text=登录后收藏好站点，与多设备同步
+text=登录后即可收藏与发布，数据保存在本机
 textSize=13sp
 textColor=#858A9B
 gravity=center
@@ -56,14 +56,14 @@ padding=20dp</ppt>
 <View id="7" did="6" type="TextView">
 <ppt>width=-1
 height=42dp
-text=登录                         注册
+text=登录 / 注册
 textSize=14sp
 textStyle=bold
 textColor=#4F46E5
 gravity=center
 background=#EEF2FF
 layout_marginBottom=17dp</ppt>
-<event></event>
+<event><eventItme type="clicki">uigo("auth_live.iyu")</eventItme></event>
 </View>
 <View id="8" did="6" type="EditText">
 <ppt>width=-1
@@ -96,7 +96,7 @@ textSize=15sp
 textStyle=bold
 textColor=#FFFFFF
 background=#4F46E5</ppt>
-<event><eventItme type="clicki">fn md.tw("账号登录功能待连接本地或云端服务")</eventItme></event>
+<event><eventItme type="clicki">fn navdata.loginLocal()</eventItme></event>
 </View>
 <View id="11" did="6" type="TextView">
 <ppt>width=-1

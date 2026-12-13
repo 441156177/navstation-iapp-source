@@ -45,7 +45,9 @@ height=-2
 app_CardcornerRadius=18dp
 cardBackgroundColor=#FFFFFF
 layout_marginBottom=12dp</ppt>
-<event></event>
+<event><eventItme type="clicki">sss.category="ai"
+sss.siteMode="category"
+uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="7" did="6" type="LinearLayout">
 <ppt>width=-1
@@ -77,10 +79,11 @@ paddingLeft=12dp</ppt>
 <View id="10" did="7" type="TextView">
 <ppt>width=-2
 height=-2
-text=08 个  ›
+text=07 个  ›
 textSize=12sp
 textColor=#81879A</ppt>
 <event><eventItme type="clicki">sss.category="ai"
+sss.siteMode="category"
 uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="11" did="4" type="CardView">
@@ -89,7 +92,9 @@ height=-2
 app_CardcornerRadius=18dp
 cardBackgroundColor=#FFFFFF
 layout_marginBottom=12dp</ppt>
-<event></event>
+<event><eventItme type="clicki">sss.category="design"
+sss.siteMode="category"
+uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="12" did="11" type="LinearLayout">
 <ppt>width=-1
@@ -125,6 +130,7 @@ text=07 个  ›
 textSize=12sp
 textColor=#81879A</ppt>
 <event><eventItme type="clicki">sss.category="design"
+sss.siteMode="category"
 uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="16" did="4" type="CardView">
@@ -133,7 +139,9 @@ height=-2
 app_CardcornerRadius=18dp
 cardBackgroundColor=#FFFFFF
 layout_marginBottom=12dp</ppt>
-<event></event>
+<event><eventItme type="clicki">sss.category="dev"
+sss.siteMode="category"
+uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="17" did="16" type="LinearLayout">
 <ppt>width=-1
@@ -169,6 +177,7 @@ text=07 个  ›
 textSize=12sp
 textColor=#81879A</ppt>
 <event><eventItme type="clicki">sss.category="dev"
+sss.siteMode="category"
 uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="21" did="4" type="CardView">
@@ -177,7 +186,9 @@ height=-2
 app_CardcornerRadius=18dp
 cardBackgroundColor=#FFFFFF
 layout_marginBottom=12dp</ppt>
-<event></event>
+<event><eventItme type="clicki">sss.category="media"
+sss.siteMode="category"
+uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="22" did="21" type="LinearLayout">
 <ppt>width=-1
@@ -213,6 +224,7 @@ text=07 个  ›
 textSize=12sp
 textColor=#81879A</ppt>
 <event><eventItme type="clicki">sss.category="media"
+sss.siteMode="category"
 uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="26" did="4" type="CardView">
@@ -221,7 +233,9 @@ height=-2
 app_CardcornerRadius=18dp
 cardBackgroundColor=#FFFFFF
 layout_marginBottom=12dp</ppt>
-<event></event>
+<event><eventItme type="clicki">sss.category="study"
+sss.siteMode="category"
+uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="27" did="26" type="LinearLayout">
 <ppt>width=-1
@@ -257,6 +271,7 @@ text=06 个  ›
 textSize=12sp
 textColor=#81879A</ppt>
 <event><eventItme type="clicki">sss.category="study"
+sss.siteMode="category"
 uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="37" did="4" type="CardView">
@@ -266,6 +281,7 @@ app_CardcornerRadius=18dp
 cardBackgroundColor=#FFFFFF
 layout_marginBottom=12dp</ppt>
 <event><eventItme type="clicki">sss.category="office"
+sss.siteMode="category"
 uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="38" did="37" type="LinearLayout">
@@ -298,7 +314,7 @@ paddingLeft=12dp</ppt>
 <View id="41" did="38" type="TextView">
 <ppt>width=-2
 height=-2
-text=效率办公  ›
+text=07 个  ›
 textSize=12sp
 textColor=#81879A</ppt>
 <event><eventItme type="clicki">sss.category="office"
@@ -311,6 +327,7 @@ app_CardcornerRadius=18dp
 cardBackgroundColor=#FFFFFF
 layout_marginBottom=12dp</ppt>
 <event><eventItme type="clicki">sss.category="news"
+sss.siteMode="category"
 uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="43" did="42" type="LinearLayout">
@@ -343,10 +360,11 @@ paddingLeft=12dp</ppt>
 <View id="46" did="43" type="TextView">
 <ppt>width=-2
 height=-2
-text=社区资讯  ›
+text=06 个  ›
 textSize=12sp
 textColor=#81879A</ppt>
 <event><eventItme type="clicki">sss.category="news"
+sss.siteMode="category"
 uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="47" did="4" type="CardView">
@@ -356,6 +374,7 @@ app_CardcornerRadius=18dp
 cardBackgroundColor=#FFFFFF
 layout_marginBottom=12dp</ppt>
 <event><eventItme type="clicki">sss.category="life"
+sss.siteMode="category"
 uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="48" did="47" type="LinearLayout">
@@ -388,10 +407,11 @@ paddingLeft=12dp</ppt>
 <View id="51" did="48" type="TextView">
 <ppt>width=-2
 height=-2
-text=生活服务  ›
+text=07 个  ›
 textSize=12sp
 textColor=#81879A</ppt>
 <event><eventItme type="clicki">sss.category="life"
+sss.siteMode="category"
 uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="31" did="1" type="LinearLayout">

@@ -60,7 +60,7 @@ gravity=center
 textSize=27sp
 textColor=#FFFFFF
 background=#8782F2</ppt>
-<event><eventItme type="clicki">uigo("auth_live.iyu")</eventItme></event>
+<event><eventItme type="clicki">uigo("settings.iyu")</eventItme></event>
 </View>
 <View id="9" did="7" type="LinearLayout">
 <ppt>width=0dp
@@ -82,12 +82,11 @@ textColor=#FFFFFF</ppt>
 <View id="11" did="9" type="TextView">
 <ppt>width=-1
 height=-2
-text=登录 / 注册，开启收藏与同步
+text=登录 / 注册，保存收藏与发布
 textSize=11sp
 textColor=#E0E7FF
 paddingTop=5dp</ppt>
-<event><eventItme type="clicki">sss.siteMode="fav"
-uigo("sites.iyu")</eventItme></event>
+<event><eventItme type="clicki">uigo("settings.iyu")</eventItme></event>
 </View>
 <View id="12" did="6" type="LinearLayout">
 <ppt>width=-1
@@ -112,7 +111,8 @@ gravity=center
 textSize=16sp
 textStyle=bold
 textColor=#FFFFFF</ppt>
-<event><eventItme type="clicki">fn md.tw("登录后查看我的收藏")</eventItme></event>
+<event><eventItme type="clicki">sss.siteMode="fav"
+uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="15" did="13" type="TextView">
 <ppt>width=0dp
@@ -123,7 +123,8 @@ gravity=center
 textSize=16sp
 textStyle=bold
 textColor=#FFFFFF</ppt>
-<event><eventItme type="clicki">uigo("publish.iyu")</eventItme></event>
+<event><eventItme type="clicki">sss.siteMode="mine"
+uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="16" did="13" type="TextView">
 <ppt>width=0dp
@@ -174,7 +175,8 @@ text=📤     我的发布                                         ›
 textSize=14sp
 textColor=#303449
 gravity=center_vertical</ppt>
-<event><eventItme type="clicki">uigo("publish.iyu")</eventItme></event>
+<event><eventItme type="clicki">sss.siteMode="mine"
+uigo("sites.iyu")</eventItme></event>
 </View>
 <View id="22" did="18" type="TextView">
 <ppt>width=-1
@@ -185,11 +187,11 @@ background=#F0F1F5</ppt>
 <View id="23" did="18" type="TextView">
 <ppt>width=-1
 height=54dp
-text=☁️     云端同步                                         ›
+text=💾     本地数据与存储                                   ›
 textSize=14sp
 textColor=#303449
 gravity=center_vertical</ppt>
-<event><eventItme type="clicki">fn md.tw("云端同步需配置服务器地址")</eventItme></event>
+<event><eventItme type="clicki">fn md.tw("收藏、发布与账号数据保存在本机；此版本不包含云端同步")</eventItme></event>
 </View>
 <View id="24" did="18" type="TextView">
 <ppt>width=-1
@@ -279,9 +281,4 @@ textSize=11sp
 textColor=#4F46E5</ppt>
 <event><eventItme type="clicki">uigo("mine.iyu")</eventItme></event>
 </View>
-<UIEventset><eventItme type="loading">fn navdata.loadSession()
-f(sss.userKey!=null)
-{
-  us(10,"text",sss.user)
-  us(11,"text","本地账户 · 点击此处切换账号")
-}</eventItme></UIEventset>
+<UIEventset><eventItme type="loading">fn navdata.renderMine()</eventItme></UIEventset>

@@ -1,15 +1,19 @@
-导航站 · iApp 原生源码
+导航站 · iApp 原生版
 
 工程格式：iApp V2.99978 源码工程
 包名：com.navstation.discover
-页面：main.iyu 首页、category.iyu 分类、sites.iyu 站点列表、
-site_detail.iyu 站点详情、publish.iyu 提交站点、feed_live.iyu 动态、
-post.iyu 发布动态、mine.iyu 个人中心、auth_live.iyu 本地登录注册、
-settings.iyu 设置、feedback.iyu 本地意见反馈。
+入口：首页 src/main.iyu
 
-res/sites.json、res/feeds.json、res/categories.json 内置原网页的 54 个站点、
-15 条动态及 8 个分类。站点搜索、详情、收藏、点赞、发布、账号和反馈数据
-在本机保存；应用不包含云端同步服务，跨设备同步需另行开发并部署后端。
+界面由 iApp 原生 TextView、EditText、CardView、ScrollView 和 ListView 组成，
+不使用 HTML/WebView 绘制界面。
+
+交互：站点搜索（包含名称、简介、标签和分类）、8 个分类筛选、站点详情和外部
+打开、收藏与点赞、本地账号注册/登录、站点和动态发布、个人收藏/发布列表、
+本地意见反馈。
+
+数据：res/sites.json、res/feeds.json、res/categories.json 包含原型内置数据。
+用户账号及新增站点、动态、反馈保存在本机。云端同步、图片头像上传和主题切换
+未包含在本工程中；请勿将本地账号密码视为经过加密的云端凭据。
 
 导入：将 NavStation.iApp 导入 iApp 工程列表，打开工程后从 src/main.iyu 运行。
-页面使用 iApp 原生控件与 ListView。源码尚未在 iApp IDE 或设备运行验证。
+源码需在 iApp IDE 或设备上导入验证。
